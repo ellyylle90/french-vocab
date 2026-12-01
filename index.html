@@ -37,7 +37,7 @@
     background:linear-gradient(150deg,#8b5cf6 0%,#9d6bf8 45%,#ac86fb 100%);
     color:#fff;
     border-radius:0 0 30px 30px;
-    padding:26px 20px 22px;
+    padding:calc(26px + env(safe-area-inset-top)) 20px 22px;
     box-shadow:0 8px 24px rgba(124,58,237,.22);
   }
   .hero h1{
@@ -404,9 +404,9 @@
     document.querySelector("meta[name=theme-color]").setAttribute("content","#8b5cf6");
 
     var foot = [];
-    if(app.scheduleNote) foot.push("<b>" + esc(app.scheduleNote) + "</b>에 새 세트가 올라와요.");
+    if(app.scheduleNote) foot.push("<b>" + esc(app.scheduleNote) + "</b>가 올라와요.");
     if(s && s.date) foot.push("마지막 업데이트 " + esc(s.label || s.date));
-    foot.push("발음은 기기 음성(fr-FR)으로 들려드려요.");
+    foot.push("발음은 기기 음성(fr-FR)으로 들려드려요. 홈 화면에 추가하면 앱처럼 열려요.");
     $("foot").innerHTML = foot.join("<br>");
   }
 
