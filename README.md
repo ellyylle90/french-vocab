@@ -70,6 +70,9 @@ data/sets.json    세트·단어 데이터 (매일 갱신되는 파일)
 `main` 브랜치에 push하면 GitHub Pages가 자동으로 다시 배포합니다(보통 30초~1분).
 `data/sets.json`은 캐시를 피하려고 `?v=타임스탬프`로 불러옵니다.
 
+커밋 작성자는 `ellyylle90 <363409649+ellyylle90@users.noreply.github.com>`를 사용합니다.
+GitHub API로 파일을 올릴 때는 `author`/`committer`를 반드시 명시해서 계정 이메일이 공개 이력에 남지 않게 합니다.
+
 ## 개인정보
 
 이 저장소에는 개인정보(실명, 연락처, 주소, 이메일 등)를 넣지 않습니다. 단어·예문 데이터만 있습니다.
