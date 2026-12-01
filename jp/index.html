@@ -628,7 +628,7 @@
       })
       .then(function(d){
         var sets = (d && d.sets) ? d.sets : [];
-        sets.forEach(function(s){ if(s.items && !s.words) s.words = s.items; });
+        sets.forEach(function(s){ if(!s.items && s.words) s.items = s.words; });
         if(!sets.length) throw new Error("빈 데이터");
         sets.sort(function(a, b){ return (a.id || 0) - (b.id || 0); });
         state.data = d;
