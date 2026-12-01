@@ -178,15 +178,15 @@
     background:#fff;border-radius:var(--radius);padding:16px 15px 14px;margin-bottom:14px;
     box-shadow:var(--card-shadow);
   }
-  .card-top{display:grid;grid-template-columns:26px 1fr auto;gap:10px;align-items:start}
+  .card-top{display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:10px;align-items:start}
   .num{
     width:26px;height:26px;border-radius:9px;background:#f3f0fb;color:#a99ec4;
     display:flex;align-items:center;justify-content:center;font-size:12.5px;font-weight:800;
   }
   .card.done .num{background:linear-gradient(135deg,#34d399,#12a866);color:#fff}
-  .word{display:flex;flex-wrap:wrap;align-items:baseline;gap:7px}
+  .word{display:flex;flex-wrap:wrap;align-items:baseline;gap:9px}
   .word h3{margin:0;font-size:22px;line-height:1.2;font-weight:800;letter-spacing:-.01em;color:#1c1533}
-  .word .ipa{font-size:12.5px;color:#a49bba;font-weight:500;letter-spacing:.01em}
+  .word .ipa{font-size:12.5px;color:#a49bba;font-weight:500;letter-spacing:.01em;white-space:nowrap}
   .meta{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:8px}
   .tag{
     border-radius:8px;padding:3px 9px;font-size:11.5px;font-weight:800;white-space:nowrap;
