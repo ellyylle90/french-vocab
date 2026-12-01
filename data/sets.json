@@ -1,0 +1,131 @@
+{
+  "app": {
+    "title": "🇫🇷 프랑스어 단어장",
+    "subtitle": "B1 · 실전 회화 · 프랑스어 발음",
+    "scheduleNote": "매일 오전 8시 30분 새 세트",
+    "dictionary": {
+      "label": "Naver 프랑스어사전 열기",
+      "url": "https://dict.naver.com/frkodict/"
+    }
+  },
+  "sets": [
+    {
+      "id": 1,
+      "date": "2026-12-01",
+      "label": "12/01 (화)",
+      "name": "꽁꽁브흐 1번째 세트",
+      "words": [
+        {
+          "fr": "cependant",
+          "ipa": "/sə.pɑ̃.dɑ̃/",
+          "pos": "접속부사",
+          "category": "B1 어휘",
+          "meaning": "하지만, 그러나 (문어·격식체)",
+          "tip": "pendant(~동안)와 생김새가 비슷해 자주 헷갈려요. 뜻은 'mais'와 같지만 더 격식 있는 표현이에요.",
+          "examples": [
+            {
+              "fr": "Le vol a été annulé ; cependant, la compagnie a proposé un autre horaire.",
+              "ko": "항공편이 취소됐지만, 항공사가 다른 시간을 제안했다."
+            },
+            {
+              "fr": "Cependant, il faut vérifier les documents avant de partir.",
+              "ko": "하지만 출발 전에 서류를 확인해야 한다."
+            },
+            {
+              "fr": "Je comprends votre point de vue ; cependant, je ne suis pas d'accord.",
+              "ko": "말씀은 이해하지만, 저는 동의하지 않습니다."
+            }
+          ]
+        },
+        {
+          "fr": "déménager",
+          "ipa": "/de.me.na.ʒe/",
+          "pos": "동사 (1군)",
+          "category": "B1 어휘",
+          "meaning": "이사하다",
+          "tip": "정리·청소는 ranger / faire le ménage. déménager à + 도시, déménager de + 장소.",
+          "examples": [
+            {
+              "fr": "Nous déménageons à Lyon le mois prochain.",
+              "ko": "우리는 다음 달에 리옹으로 이사해요."
+            },
+            {
+              "fr": "Tu as déménagé ? Je ne savais pas.",
+              "ko": "이사했어? 몰랐어."
+            },
+            {
+              "fr": "Déménager coûte cher : il faut payer le camion et les cartons.",
+              "ko": "이사는 돈이 많이 들어요. 트럭과 상자 값을 내야 하니까요."
+            }
+          ]
+        },
+        {
+          "fr": "pouvoir",
+          "ipa": "/pu.vwaʁ/",
+          "pos": "동사 (불규칙)",
+          "category": "B1 어휘",
+          "meaning": "~할 수 있다, ~해도 되다",
+          "tip": "je peux / tu peux / il peut. 과거는 j'ai pu. '~해야 한다'는 devoir(je dois)예요.",
+          "examples": [
+            {
+              "fr": "Je peux vous aider si vous voulez.",
+              "ko": "원하시면 도와드릴 수 있어요."
+            },
+            {
+              "fr": "Est-ce que je peux payer par carte ?",
+              "ko": "카드로 결제해도 될까요?"
+            },
+            {
+              "fr": "Je n'ai pas pu venir hier, désolé.",
+              "ko": "어제 못 와서 미안해요."
+            }
+          ]
+        },
+        {
+          "fr": "disponible",
+          "ipa": "/dis.po.nibl/",
+          "pos": "형용사",
+          "category": "실전 회화",
+          "meaning": "시간이 되는, (자리·물건이) 이용 가능한",
+          "tip": "사람에게 쓰면 '시간이 되다', 사물에 쓰면 '구할 수 있다'. être disponible = 시간이 되다.",
+          "examples": [
+            {
+              "fr": "Vous êtes disponible demain à 14 heures ?",
+              "ko": "내일 오후 2시에 시간 괜찮으세요?"
+            },
+            {
+              "fr": "Cette chambre est disponible à partir du 3 décembre.",
+              "ko": "이 방은 12월 3일부터 이용할 수 있어요."
+            },
+            {
+              "fr": "Je ne suis pas disponible cette semaine, mais je peux rappeler lundi.",
+              "ko": "이번 주는 시간이 안 되는데, 월요일에 다시 전화드려도 될까요?"
+            }
+          ]
+        },
+        {
+          "fr": "rendez-vous",
+          "ipa": "/ʁɑ̃.də.vu/",
+          "pos": "명사 (남성)",
+          "category": "실전 회화",
+          "meaning": "약속, 만날 약속(미팅)",
+          "tip": "prendre rendez-vous = 약속을 잡다, avoir rendez-vous = 약속이 있다, décaler un rendez-vous = 약속을 미루다.",
+          "examples": [
+            {
+              "fr": "J'ai rendez-vous avec le client à 10 heures.",
+              "ko": "10시에 고객과 미팅 약속이 있어요."
+            },
+            {
+              "fr": "Je voudrais prendre rendez-vous pour vendredi.",
+              "ko": "금요일로 약속을 잡고 싶습니다."
+            },
+            {
+              "fr": "Désolé, j'ai un autre rendez-vous à 15 heures. On peut décaler ?",
+              "ko": "죄송해요, 15시에 다른 약속이 있어서요. 미룰 수 있을까요?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
