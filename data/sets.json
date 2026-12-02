@@ -244,6 +244,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 3,
+      "date": "2026-12-03",
+      "label": "12/03 (목)",
+      "name": "꽁꽁브흐 3번째 세트",
+      "words": [
+        {
+          "fr": "prévenir",
+          "ipa": "/pʁe.və.niʁ/",
+          "pos": "동사 (불규칙)",
+          "category": "B1 어휘",
+          "meaning": "미리 알리다, 미리 통보하다 / 경고하다",
+          "tip": "알릴 사람은 목적어로, 알릴 내용은 de로: prévenir qn de qch. 영어 prevent(막다)와 달리 프랑스어에서는 ‘미리 알리다’예요. 과거분사는 prévenu.",
+          "examples": [
+            {
+              "fr": "Prévenez-moi si l’horaire change.",
+              "ko": "시간이 바뀌면 미리 알려 주세요."
+            },
+            {
+              "fr": "Il m’a prévenu de son retard hier soir.",
+              "ko": "그는 어젯밤 늦는다고 미리 알려 주었어요."
+            },
+            {
+              "fr": "Nous avons prévenu le client que la livraison serait décalée.",
+              "ko": "우리는 고객에게 배송이 미뤄질 거라고 미리 알렸어요."
+            }
+          ]
+        },
+        {
+          "fr": "frais",
+          "ipa": "/fʁɛ/",
+          "pos": "명사 (남성 복수)",
+          "category": "B1 어휘",
+          "meaning": "비용, 경비",
+          "tip": "거의 복수형 frais로 씁니다. 출장 경비는 frais de déplacement, 배송비는 frais de port. ‘신선한·서늘한’ 뜻의 형용사 frais와 철자가 같으니 문맥으로 구분하세요.",
+          "examples": [
+            {
+              "fr": "Les frais de déplacement sont remboursés sur justificatif.",
+              "ko": "출장 경비는 증빙 서류를 내면 환급됩니다."
+            },
+            {
+              "fr": "Les frais de livraison sont inclus dans le devis.",
+              "ko": "배송비는 견적서에 포함되어 있습니다."
+            },
+            {
+              "fr": "Il faut garder tous les reçus pour justifier les frais.",
+              "ko": "경비를 증명하려면 영수증을 모두 보관해야 해요."
+            }
+          ]
+        },
+        {
+          "fr": "se débrouiller",
+          "ipa": "/sə de.bʁu.je/",
+          "pos": "대명동사",
+          "category": "B1 어휘",
+          "meaning": "(혼자 힘으로) 해내다, 어떻게든 처리하다 / 처신하다",
+          "tip": "잘하는 정도는 très bien / mal로 말해요: Je me débrouille bien en français. 명령형 Débrouille-toi !는 ‘알아서 해!’라서 윗사람에게는 쓰지 않아요.",
+          "examples": [
+            {
+              "fr": "Ne t’inquiète pas, je me débrouille pour le transport.",
+              "ko": "걱정하지 마, 이동은 내가 알아서 할게."
+            },
+            {
+              "fr": "Elle se débrouille très bien en anglais.",
+              "ko": "그녀는 영어로는 혼자 잘 해내요."
+            },
+            {
+              "fr": "On s’est débrouillés sans guide pendant tout le séjour.",
+              "ko": "우리는 여행 내내 가이드 없이 알아서 다녔어요."
+            }
+          ]
+        },
+        {
+          "fr": "assister à",
+          "ipa": "/a.sis.te a/",
+          "pos": "동사구",
+          "category": "실전 회화",
+          "meaning": "(회의·행사에) 참석하다",
+          "tip": "à가 붙어야 ‘참석하다’예요. assister qn(à 없이)은 ‘돕다’라는 뜻이라 완전히 달라집니다. 회의·발표·공연·교육에 씁니다.",
+          "examples": [
+            {
+              "fr": "J’ai assisté à la réunion hier matin.",
+              "ko": "어제 아침 회의에 참석했어요."
+            },
+            {
+              "fr": "Est-ce que vous assistez à la présentation de 15 h ?",
+              "ko": "15시 발표에 참석하시나요?"
+            },
+            {
+              "fr": "Il faudrait assister à la formation avant d’utiliser le logiciel.",
+              "ko": "그 프로그램을 쓰기 전에 교육을 들어야 해요."
+            }
+          ]
+        },
+        {
+          "fr": "mettre à jour",
+          "ipa": "/mɛtʁ a ʒuʁ/",
+          "pos": "동사구",
+          "category": "실전 회화",
+          "meaning": "최신 상태로 갱신하다, 업데이트하다",
+          "tip": "mettre à jour는 ‘최신으로 만들다’, mettre au courant은 ‘사정을 알려 주다’. 명사로는 une mise à jour(업데이트)예요. 문서·일정·프로그램 모두에 씁니다.",
+          "examples": [
+            {
+              "fr": "Je mets à jour le planning avant la réunion.",
+              "ko": "회의 전에 일정표를 최신으로 고쳐 둘게요."
+            },
+            {
+              "fr": "Pouvez-vous mettre à jour vos coordonnées dans le système ?",
+              "ko": "시스템에 연락처 정보를 최신으로 바꿔 주시겠어요?"
+            },
+            {
+              "fr": "Le logiciel se met à jour automatiquement chaque soir.",
+              "ko": "그 프로그램은 매일 저녁 자동으로 업데이트됩니다."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
