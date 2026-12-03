@@ -362,6 +362,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 4,
+      "date": "2026-12-04",
+      "label": "12/04 (금)",
+      "name": "꽁꽁브흐 4번째 세트",
+      "words": [
+        {
+          "fr": "emprunter",
+          "ipa": "/ɑ̃.pʁœ̃.te/",
+          "pos": "동사 (1군)",
+          "category": "B1 어휘",
+          "meaning": "(돈·물건을) 빌리다",
+          "tip": "‘빌려주다’는 prêter라서 방향이 반대예요. 사람에게 빌릴 때는 emprunter qch à qn. 은행 대출은 emprunter de l’argent à la banque.",
+          "examples": [
+            {
+              "fr": "J’ai emprunté un parapluie à la réception.",
+              "ko": "프런트에서 우산을 하나 빌렸어요."
+            },
+            {
+              "fr": "Il a emprunté de l’argent à son frère pour payer le loyer.",
+              "ko": "그는 월세를 내려고 형에게 돈을 빌렸어요."
+            },
+            {
+              "fr": "Est-ce que je peux emprunter votre stylo deux minutes ?",
+              "ko": "펜을 잠깐 빌려도 될까요?"
+            }
+          ]
+        },
+        {
+          "fr": "malgré",
+          "ipa": "/mal.ɡʁe/",
+          "pos": "전치사",
+          "category": "B1 어휘",
+          "meaning": "~에도 불구하고",
+          "tip": "malgré 뒤에는 명사만 옵니다(malgré la pluie). 절을 이어야 하면 bien que + 접속법이나 même si + 직설법을 써요.",
+          "examples": [
+            {
+              "fr": "Malgré la pluie, nous sommes sortis nous promener.",
+              "ko": "비에도 불구하고 우리는 산책하러 나갔어요."
+            },
+            {
+              "fr": "Elle a fini le dossier malgré la fatigue.",
+              "ko": "그녀는 피로에도 불구하고 서류 작업을 끝냈어요."
+            },
+            {
+              "fr": "Malgré le prix élevé, cet hôtel est toujours complet.",
+              "ko": "가격이 비싼데도 그 호텔은 늘 만실이에요."
+            }
+          ]
+        },
+        {
+          "fr": "dès que",
+          "ipa": "/dɛ kə/",
+          "pos": "접속사구",
+          "category": "B1 어휘",
+          "meaning": "~하자마자, ~하는 대로",
+          "tip": "앞으로의 일에도 뒤에는 현재시제를 씁니다: Dès que j’arrive, je t’appelle. (영어 as soon as + 현재와 같은 감각)",
+          "examples": [
+            {
+              "fr": "Je vous appelle dès que j’ai la réponse.",
+              "ko": "답을 받는 대로 전화드릴게요."
+            },
+            {
+              "fr": "Dès qu’il est arrivé, il a ouvert son ordinateur.",
+              "ko": "그는 도착하자마자 노트북을 열었어요."
+            },
+            {
+              "fr": "Prévenez-nous dès que la livraison part.",
+              "ko": "배송이 출발하는 대로 저희에게 알려 주세요."
+            }
+          ]
+        },
+        {
+          "fr": "rater",
+          "ipa": "/ʁa.te/",
+          "pos": "동사 (1군)",
+          "category": "실전 회화",
+          "meaning": "(교통편·기회를) 놓치다 / 실패하다, 망치다",
+          "tip": "놓친 대상이 목적어로 바로 옵니다: rater le train, rater un rendez-vous. 시험에 떨어지는 것도 rater l’examen이라고 해요.",
+          "examples": [
+            {
+              "fr": "Désolé, j’ai raté le train de 7 heures.",
+              "ko": "죄송해요, 7시 기차를 놓쳤어요."
+            },
+            {
+              "fr": "Dépêchons-nous, on va rater l’avion.",
+              "ko": "서두르자, 비행기 놓치겠어."
+            },
+            {
+              "fr": "Il a raté son entretien parce qu’il est arrivé en retard.",
+              "ko": "그는 늦게 도착하는 바람에 면접을 망쳤어요."
+            }
+          ]
+        },
+        {
+          "fr": "s’occuper de",
+          "ipa": "/s‿ɔ.ky.pe də/",
+          "pos": "대명동사",
+          "category": "실전 회화",
+          "meaning": "~을 맡아 처리하다 / ~을 돌보다",
+          "tip": "‘Je m’en occupe.’는 ‘제가 처리할게요’. 일은 s’occuper de qch, 사람을 돌볼 때는 s’occuper de qn. 형용사 occupé(바쁜)와 구분하세요.",
+          "examples": [
+            {
+              "fr": "Je m’occupe de la réservation, pas de souci.",
+              "ko": "예약은 제가 할게요, 걱정 마세요."
+            },
+            {
+              "fr": "Qui s’occupe des enfants ce soir ?",
+              "ko": "오늘 저녁에는 누가 아이들을 봐요?"
+            },
+            {
+              "fr": "Elle s’est occupée de tout pendant mon absence.",
+              "ko": "내가 없는 동안 그녀가 모든 걸 처리했어요."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
