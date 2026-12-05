@@ -598,6 +598,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 6,
+      "date": "2026-12-06",
+      "label": "12/06 (일)",
+      "name": "꽁꽁브흐 6번째 세트",
+      "words": [
+        {
+          "fr": "ranger",
+          "ipa": "/ʁɑ̃.ʒe/",
+          "pos": "동사 (1군)",
+          "category": "B1 어휘",
+          "meaning": "(물건을) 정리하다, 제자리에 넣다",
+          "tip": "déménager(이사하다)와 헷갈리기 쉬워요. ranger는 물건을 제자리에 정리하는 것, 명사 rangement는 '정리·수납'이에요.",
+          "examples": [
+            {
+              "fr": "Peux-tu ranger tes affaires avant de sortir ?",
+              "ko": "나가기 전에 네 물건 좀 정리해 줄래?"
+            },
+            {
+              "fr": "J'ai passé la matinée à ranger le placard de la chambre.",
+              "ko": "나는 오전 내내 방 옷장을 정리했어요."
+            },
+            {
+              "fr": "Range les documents dans le classeur, s'il vous plaît.",
+              "ko": "서류를 파일에 정리해 넣어 주세요."
+            }
+          ]
+        },
+        {
+          "fr": "depuis",
+          "ipa": "/də.pɥi/",
+          "pos": "전치사",
+          "category": "B1 어휘",
+          "meaning": "~부터 (지금까지), ~이래로 / (depuis que + 문장) ~한 이후로",
+          "tip": "depuis + 현재시제는 '지금까지 계속'이에요 (Je travaille ici depuis 2020). 끝난 기간은 pendant, '3년 전에'는 il y a trois ans예요.",
+          "examples": [
+            {
+              "fr": "J'habite à Séoul depuis trois ans.",
+              "ko": "저는 3년째 서울에 살고 있어요."
+            },
+            {
+              "fr": "Je ne l'ai pas vu depuis mardi.",
+              "ko": "화요일 이후로 그를 못 봤어요."
+            },
+            {
+              "fr": "Depuis qu'il a changé de poste, il est beaucoup plus occupé.",
+              "ko": "그가 자리를 옮긴 뒤로 훨씬 바빠졌어요."
+            }
+          ]
+        },
+        {
+          "fr": "compter sur",
+          "ipa": "/kɔ̃.te syʁ/",
+          "pos": "동사구",
+          "category": "실전 회화",
+          "meaning": "(~을) 믿고 의지하다, 기대하다",
+          "tip": "compter만 쓰면 '세다', compter + 동사원형은 '~할 작정이다'(Je compte partir demain)예요. 사람에게 기대는 건 compter sur quelqu'un.",
+          "examples": [
+            {
+              "fr": "Je compte sur vous pour la réunion de demain.",
+              "ko": "내일 회의는 여러분을 믿을게요."
+            },
+            {
+              "fr": "Tu peux compter sur moi, je t'enverrai le dossier ce soir.",
+              "ko": "저를 믿어도 돼요, 오늘 저녁에 서류를 보내 드릴게요."
+            },
+            {
+              "fr": "Ils comptent sur la livraison avant vendredi.",
+              "ko": "그들은 금요일 전에 납품되기를 기대하고 있어요."
+            }
+          ]
+        },
+        {
+          "fr": "se renseigner",
+          "ipa": "/sə ʁɑ̃.sɛ.ɲe/",
+          "pos": "대명동사",
+          "category": "실전 회화",
+          "meaning": "알아보다, 문의하다",
+          "tip": "renseigner quelqu'un은 '~에게 정보를 알려주다', se renseigner는 '스스로 알아보다'예요. 대상은 sur, 문의 상대는 auprès de로 이어져요.",
+          "examples": [
+            {
+              "fr": "Je vais me renseigner sur les horaires du train.",
+              "ko": "기차 시간표를 알아볼게요."
+            },
+            {
+              "fr": "Renseignez-vous auprès de la réception pour le petit-déjeuner.",
+              "ko": "조식은 프런트에 문의해 주세요."
+            },
+            {
+              "fr": "Elle s'est renseignée sur les prix avant de réserver.",
+              "ko": "그녀는 예약하기 전에 가격을 알아봤어요."
+            }
+          ]
+        },
+        {
+          "fr": "tomber en panne",
+          "ipa": "/tɔ̃.be ɑ̃ pan/",
+          "pos": "동사구",
+          "category": "실전 회화",
+          "meaning": "(차·기계가) 고장 나다, 멈추다",
+          "tip": "panne은 '고장'이라는 명사이고, être en panne은 고장 난 상태예요. 사람에게는 쓰지 않아요. '차가 시동이 안 걸린다'는 La voiture ne démarre pas.",
+          "examples": [
+            {
+              "fr": "Notre voiture est tombée en panne sur l'autoroute.",
+              "ko": "우리 차가 고속도로에서 고장 났어요."
+            },
+            {
+              "fr": "L'ascenseur tombe en panne au moins une fois par mois.",
+              "ko": "엘리베이터가 적어도 한 달에 한 번은 고장 나요."
+            },
+            {
+              "fr": "En cas de panne, appelez ce numéro.",
+              "ko": "고장이 나면 이 번호로 전화하세요."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
