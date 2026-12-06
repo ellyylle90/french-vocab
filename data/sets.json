@@ -716,6 +716,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 7,
+      "date": "2026-12-07",
+      "label": "12/07 (월)",
+      "name": "꽁꽁브흐 7번째 세트",
+      "words": [
+        {
+          "fr": "prêter",
+          "ipa": "/pʁe.te/",
+          "pos": "동사 (1군)",
+          "category": "B1 어휘",
+          "meaning": "(돈·물건을) 빌려주다",
+          "tip": "emprunter(빌리다)와 방향이 반대예요. 내가 주면 prêter, 내가 받으면 emprunter. '~에게 돈을 빌려주다'는 prêter de l'argent à quelqu'un이에요.",
+          "examples": [
+            {
+              "fr": "Tu peux me prêter ton chargeur ?",
+              "ko": "충전기 좀 빌려줄 수 있어?"
+            },
+            {
+              "fr": "Il m'a prêté sa voiture pour le week-end.",
+              "ko": "그가 주말 동안 나에게 차를 빌려줬어요."
+            },
+            {
+              "fr": "Je ne prête jamais mes livres, je les perds tout le temps.",
+              "ko": "저는 책을 절대 빌려주지 않아요, 자꾸 잃어버리거든요."
+            }
+          ]
+        },
+        {
+          "fr": "à partir de",
+          "ipa": "/a paʁ.tiʁ də/",
+          "pos": "전치사구",
+          "category": "B1 어휘",
+          "meaning": "~부터, ~을 기점으로 (시점·장소)",
+          "tip": "depuis가 '지금까지 계속'이라면 à partir de는 '그때부터 시작'이에요 (À partir de lundi, je change d'horaire). 끝나는 지점은 jusqu'à로 받아요.",
+          "examples": [
+            {
+              "fr": "Le magasin est ouvert à partir de 9 heures.",
+              "ko": "가게는 9시부터 문을 열어요."
+            },
+            {
+              "fr": "À partir de la semaine prochaine, les horaires changent.",
+              "ko": "다음 주부터 근무 시간이 바뀌어요."
+            },
+            {
+              "fr": "On peut réserver à partir du 1er décembre.",
+              "ko": "12월 1일부터 예약할 수 있어요."
+            }
+          ]
+        },
+        {
+          "fr": "se rendre compte de",
+          "ipa": "/sə ʁɑ̃dʁ kɔ̃t də/",
+          "pos": "대명동사",
+          "category": "B1 어휘",
+          "meaning": "(~을) 깨닫다, 알아차리다 / (se rendre compte que + 문장) ~라는 걸 알다",
+          "tip": "대상이 명사면 de, 문장이면 que로 이어져요. 문어의 réaliser보다 회화에서 훨씬 자주 쓰여요. 과거분사는 rendu로 변하지 않아요 (Elle s'est rendu compte).",
+          "examples": [
+            {
+              "fr": "Je me suis rendu compte que j'avais oublié mes clés.",
+              "ko": "열쇠를 두고 온 걸 깨달았어요."
+            },
+            {
+              "fr": "Elle s'est rendu compte de son erreur trop tard.",
+              "ko": "그녀는 너무 늦게서야 자기 실수를 알아차렸어요."
+            },
+            {
+              "fr": "Tu te rends compte de l'importance de ce dossier ?",
+              "ko": "이 서류가 얼마나 중요한지 알겠어요?"
+            }
+          ]
+        },
+        {
+          "fr": "au cas où",
+          "ipa": "/o ka u/",
+          "pos": "접속사구",
+          "category": "실전 회화",
+          "meaning": "혹시 ~할 경우에 대비해서, ~할지도 모르니",
+          "tip": "뒤에는 조건법이 와요 (au cas où il pleuvrait). si처럼 현재시제를 쓰지 않는 게 포인트예요. 문장 끝에 au cas où만 붙여 '혹시 몰라서'로도 써요.",
+          "examples": [
+            {
+              "fr": "Prends un parapluie, au cas où il pleuvrait.",
+              "ko": "혹시 비가 올지 모르니 우산 챙겨."
+            },
+            {
+              "fr": "Au cas où tu aurais un empêchement, appelle-moi.",
+              "ko": "혹시 일이 생기면 전화해."
+            },
+            {
+              "fr": "J'ai noté le numéro de la réception, au cas où.",
+              "ko": "혹시 몰라서 프런트 번호를 적어 뒀어요."
+            }
+          ]
+        },
+        {
+          "fr": "relancer",
+          "ipa": "/ʁə.lɑ̃.se/",
+          "pos": "동사 (1군)",
+          "category": "실전 회화",
+          "meaning": "(결제·회신을) 재촉하다, 다시 연락하다 / (일·사업을) 다시 추진하다",
+          "tip": "'다시 던지다'에서 '독촉하다'가 됐어요. relancer une facture는 미납 청구서를 재촉하는 것, relancer un client는 고객에게 다시 연락하는 것이에요.",
+          "examples": [
+            {
+              "fr": "J'ai relancé le client pour la facture de novembre.",
+              "ko": "11월 청구서 때문에 고객에게 다시 연락했어요."
+            },
+            {
+              "fr": "Si tu n'as pas de réponse d'ici vendredi, relance-les.",
+              "ko": "금요일까지 답이 없으면 그쪽에 다시 연락해."
+            },
+            {
+              "fr": "Il faut relancer le projet, tout est à l'arrêt.",
+              "ko": "프로젝트를 다시 진행해야 해요, 전부 멈춰 있어요."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
