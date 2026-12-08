@@ -952,6 +952,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 9,
+      "date": "2026-12-09",
+      "label": "12/09 (수)",
+      "name": "꽁꽁브흐 9번째 세트",
+      "words": [
+        {
+          "fr": "entraîner",
+          "ipa": "/ɑ̃.tʁe.ne/",
+          "pos": "동사 (1군)",
+          "category": "B1 어휘",
+          "meaning": "초래하다, 불러일으키다 / (entraîner qn) ~을 끌어들이다, 데려가다",
+          "tip": "원인과 결과를 이어 말할 때 자주 써요. provoquer·causer와 비슷하지만 entraîner는 '연쇄적으로 끌고 간다'는 느낌이에요. 명사 entraînement은 '훈련'이라는 다른 뜻이니 문맥으로 구분해요.",
+          "examples": [
+            {
+              "fr": "Ce retard risque d'entraîner des problèmes pour toute l'équipe.",
+              "ko": "이 지연은 팀 전체에 문제를 불러올 수 있어요."
+            },
+            {
+              "fr": "La fermeture de la route a entraîné de longs embouteillages.",
+              "ko": "도로가 막혀서 긴 정체가 생겼어요."
+            },
+            {
+              "fr": "Il m'a entraîné dans une discussion sans fin.",
+              "ko": "그는 나를 끝없는 논쟁에 끌어들였어요."
+            }
+          ]
+        },
+        {
+          "fr": "démarche",
+          "ipa": "/de.maʁʃ/",
+          "pos": "명사 (여성)",
+          "category": "B1 어휘",
+          "meaning": "(행정) 절차, 수속 / 접근 방식, 풀어 가는 방법",
+          "tip": "서류·신청 같은 행정 절차는 보통 복수로 faire les démarches라고 해요. '접근 방식'이라는 뜻도 많고, 걸음걸이를 뜻하기도 하니 문맥을 보세요.",
+          "examples": [
+            {
+              "fr": "Quelles démarches faut-il faire pour changer d'adresse ?",
+              "ko": "주소를 바꾸려면 어떤 절차를 밟아야 하나요?"
+            },
+            {
+              "fr": "J'ai commencé les démarches en ligne hier soir.",
+              "ko": "어젯밤에 온라인으로 수속을 시작했어요."
+            },
+            {
+              "fr": "Sa démarche est intéressante, mais il manque encore des chiffres.",
+              "ko": "그의 접근 방식은 흥미롭지만 아직 숫자가 부족해요."
+            }
+          ]
+        },
+        {
+          "fr": "bénéficier de",
+          "ipa": "/be.ne.fi.sje də/",
+          "pos": "동사 (1군) + de",
+          "category": "B1 어휘",
+          "meaning": "(혜택·할인·지원을) 받다, 누리다",
+          "tip": "주어가 혜택을 받는 쪽이고 de 뒤에 그 혜택이 와요. profiter de가 '~을 이용하다'로 더 넓다면, bénéficier de는 제도나 조건에서 얻는 느낌이에요. 반대로 '~에게 혜택을 주다'는 faire bénéficier qn de qch예요.",
+          "examples": [
+            {
+              "fr": "Les étudiants bénéficient d'une réduction de 30 %.",
+              "ko": "학생들은 30% 할인을 받아요."
+            },
+            {
+              "fr": "Vous pouvez bénéficier d'un mois gratuit si vous vous inscrivez maintenant.",
+              "ko": "지금 가입하면 한 달 무료 혜택을 받을 수 있어요."
+            },
+            {
+              "fr": "Ce quartier bénéficie d'un bon réseau de bus.",
+              "ko": "이 동네는 버스 노선이 잘 되어 있어요."
+            }
+          ]
+        },
+        {
+          "fr": "Ça marche",
+          "ipa": "/sa maʁʃ/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "좋아요, 그렇게 해요 / (기계·방식이) 돌아가다, 통하다",
+          "tip": "약속이나 제안을 받아들일 때 D'accord보다 훨씬 흔하게 쓰는 말이에요. 기계가 작동한다는 뜻도 있어서 Ça ne marche pas는 '안 돼요, 고장 났어요'가 돼요.",
+          "examples": [
+            {
+              "fr": "— On se retrouve à dix heures devant l'entrée ? — Ça marche.",
+              "ko": "— 10시에 입구 앞에서 만날까요? — 좋아요."
+            },
+            {
+              "fr": "Mon réveil ne marche plus depuis hier.",
+              "ko": "어제부터 알람시계가 작동하지 않아요."
+            },
+            {
+              "fr": "Ici, ça marche comme ça : on prend un ticket à l'accueil.",
+              "ko": "여기서는 이렇게 해요, 안내 데스크에서 번호표를 받아야 해요."
+            }
+          ]
+        },
+        {
+          "fr": "Tant pis",
+          "ipa": "/tɑ̃ pi/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "어쩔 수 없네요, 아쉽지만 그럼요 (체념·포기)",
+          "tip": "이미 되돌릴 수 없는 일을 짧게 받아들일 때 써요. 반대말은 Tant mieux(잘됐네요). 상대에게는 '네 손해는 네 몫'처럼 들릴 수 있으니, 정중하게는 Ce n'est pas grave나 Tant pis pour moi로 바꿔 써요.",
+          "examples": [
+            {
+              "fr": "Le musée est fermé aujourd'hui ? Tant pis, on y va demain.",
+              "ko": "박물관이 오늘 문을 닫았대요? 어쩔 수 없죠, 내일 가요."
+            },
+            {
+              "fr": "J'ai oublié mon parapluie. Tant pis, je cours jusqu'à la voiture.",
+              "ko": "우산을 두고 왔네요. 어쩔 수 없죠, 차까지 뛰어갈게요."
+            },
+            {
+              "fr": "— Tu ne peux pas venir samedi ? — Non, j'ai déjà quelque chose. — Tant pis, ce sera pour une autre fois.",
+              "ko": "— 토요일에 못 와? — 응, 이미 약속이 있어. — 아쉽지만 다음 기회에 하자."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
