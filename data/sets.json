@@ -1070,6 +1070,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 10,
+      "date": "2026-12-10",
+      "label": "12/10 (목)",
+      "name": "꽁꽁브흐 10번째 세트",
+      "words": [
+        {
+          "fr": "tenir compte de",
+          "ipa": "/tə.niʁ kɔ̃t də/",
+          "pos": "동사구 (tenir + de)",
+          "category": "B1 어휘",
+          "meaning": "~을 고려하다, ~을 반영하다",
+          "tip": "판단이나 결정을 내릴 때 조건을 넣는다는 뜻이에요. 'compter sur'(믿고 의지하다)와 헷갈리기 쉬운데, tenir compte de는 '조건으로 따져 넣다'예요. 절이 이어지면 tenir compte du fait que + 문장으로 써요.",
+          "examples": [
+            {
+              "fr": "Il faut tenir compte du trafic avant de partir.",
+              "ko": "출발하기 전에 교통 상황을 고려해야 해요."
+            },
+            {
+              "fr": "Nous avons tenu compte de vos remarques dans la nouvelle version.",
+              "ko": "새 버전에 보내 주신 의견을 반영했어요."
+            },
+            {
+              "fr": "Tiens compte du fait qu'elle travaille aussi le week-end.",
+              "ko": "그녀가 주말에도 일한다는 점을 고려해요."
+            }
+          ]
+        },
+        {
+          "fr": "actuellement",
+          "ipa": "/ak.tɥɛl.mɑ̃/",
+          "pos": "부사",
+          "category": "B1 어휘",
+          "meaning": "현재, 지금 (지금 이 시점에)",
+          "tip": "영어 actually에 끌려 '실제로'로 읽기 쉬운 함정이에요. actuellement은 '현재'이고, '실제로'는 en fait나 en réalité예요. 지금 진행 중인 상태나 근무·영업 상황을 말할 때 자주 써요.",
+          "examples": [
+            {
+              "fr": "Il est actuellement en réunion, je peux prendre un message.",
+              "ko": "그분은 지금 회의 중이라 메모를 받아 둘 수 있어요."
+            },
+            {
+              "fr": "Le magasin est actuellement fermé pour travaux.",
+              "ko": "그 가게는 지금 공사 중이라 문을 닫았어요."
+            },
+            {
+              "fr": "Actuellement, je travaille sur deux projets différents.",
+              "ko": "지금은 서로 다른 두 프로젝트를 진행하고 있어요."
+            }
+          ]
+        },
+        {
+          "fr": "exigeant",
+          "ipa": "/ɛɡ.zi.ʒɑ̃/",
+          "pos": "형용사 (여성 exigeante)",
+          "category": "B1 어휘",
+          "meaning": "요구가 많은, 까다로운 / (기준이) 엄격한",
+          "tip": "사람에게 쓰면 '까다롭다'는 뜻이지만, 기준이 높다는 칭찬으로도 써요. 여성형은 exigeante, 명사형 exigence는 '요구 사항'이에요. un client exigeant, un travail exigeant처럼 자주 써요.",
+          "examples": [
+            {
+              "fr": "C'est un client exigeant, mais très fidèle.",
+              "ko": "까다로운 고객이지만 아주 단골이에요."
+            },
+            {
+              "fr": "Ce poste demande d'être exigeant sur la qualité.",
+              "ko": "이 자리는 품질에 엄격해야 해요."
+            },
+            {
+              "fr": "Mon professeur est exigeant, mais ses cours sont passionnants.",
+              "ko": "선생님이 까다롭지만 수업은 아주 재미있어요."
+            }
+          ]
+        },
+        {
+          "fr": "Ça dépend",
+          "ipa": "/sa de.pɑ̃/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "경우에 따라 달라요, 그때그때 달라요 / (바로 답하기 어려울 때) 글쎄요",
+          "tip": "예/아니오로 바로 답하기 어려울 때 먼저 던지는 말이에요. 뒤에 조건을 붙여 Ça dépend du prix, Ça dépend de la quantité처럼 이어 말해요. 정중하게는 Ça dépend de votre situation으로 상대에 맞춰요.",
+          "examples": [
+            {
+              "fr": "— Tu viens samedi ? — Ça dépend, je finis peut-être tard.",
+              "ko": "— 토요일에 와? — 상황에 따라 달라, 어쩌면 늦게 끝날지도 몰라."
+            },
+            {
+              "fr": "Le prix ? Ça dépend de la quantité.",
+              "ko": "가격이요? 수량에 따라 달라요."
+            },
+            {
+              "fr": "— C'est loin d'ici ? — Ça dépend de ce que tu appelles loin.",
+              "ko": "— 여기서 멀어? — 뭐가 멀다고 보느냐에 따라 다르죠."
+            }
+          ]
+        },
+        {
+          "fr": "N'hésitez pas à",
+          "ipa": "/ne.zi.te pɑ.z‿a/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "주저하지 말고 ~하세요, 편하게 ~하세요",
+          "tip": "상대에게 부담 없이 무언가 해도 된다고 권하는 정중한 말이에요. 뒤에는 동사원형이 와요(N'hésitez pas à me contacter). 친한 사이에는 N'hésite pas로 반말로 바꿔 써요.",
+          "examples": [
+            {
+              "fr": "N'hésitez pas à me contacter si vous avez des questions.",
+              "ko": "질문이 있으시면 편하게 연락 주세요."
+            },
+            {
+              "fr": "N'hésitez pas à demander, je suis là pour ça.",
+              "ko": "망설이지 말고 물어보세요, 그러라고 있는 거예요."
+            },
+            {
+              "fr": "N'hésitez pas à prendre un café en attendant.",
+              "ko": "기다리는 동안 커피 한 잔 하셔도 괜찮아요."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
