@@ -1188,6 +1188,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 11,
+      "date": "2026-12-11",
+      "label": "12/11 (금)",
+      "name": "꽁꽁브흐 11번째 세트",
+      "words": [
+        {
+          "fr": "épargner",
+          "ipa": "/e.paʁ.ɲe/",
+          "pos": "동사",
+          "category": "B1 어휘",
+          "meaning": "저축하다, 모으다 / (시간·힘·수고를) 덜어 주다, 아끼게 하다",
+          "tip": "돈을 모을 때 쓰는 기본 동사예요. 'gaspiller'(낭비하다)의 반대말이고, épargner qch à qn은 '~에게 …을 덜어 주다'는 뜻이에요(Cela m'épargne du temps). 목적어 없이 'J'épargne'만으로도 '저축하고 있어요'가 돼요.",
+          "examples": [
+            {
+              "fr": "J'épargne un peu chaque mois pour un voyage.",
+              "ko": "여행을 위해 매달 조금씩 저축해요."
+            },
+            {
+              "fr": "Cette machine nous épargne beaucoup de temps.",
+              "ko": "이 기계 덕분에 시간이 많이 절약돼요."
+            },
+            {
+              "fr": "Il a épargné pendant deux ans pour acheter une voiture.",
+              "ko": "그는 차를 사려고 2년 동안 돈을 모았어요."
+            }
+          ]
+        },
+        {
+          "fr": "améliorer",
+          "ipa": "/a.me.ljɔ.ʁe/",
+          "pos": "동사 (대명동사 s'améliorer)",
+          "category": "B1 어휘",
+          "meaning": "개선하다, 나아지게 하다 / (s'améliorer) 좋아지다, 향상되다",
+          "tip": "'augmenter'가 양을 늘리는 것이라면, améliorer는 이미 있는 것의 질이나 상태를 더 낫게 만드는 거예요. 스스로 좋아지는 경우에는 s'améliorer를 써서 'Mon français s'améliore'(프랑스어가 늘고 있어요)처럼 말해요.",
+          "examples": [
+            {
+              "fr": "Nous devons améliorer la qualité du service.",
+              "ko": "우리는 서비스의 질을 개선해야 해요."
+            },
+            {
+              "fr": "Mon français s'améliore petit à petit.",
+              "ko": "제 프랑스어가 조금씩 늘고 있어요."
+            },
+            {
+              "fr": "Cette application a beaucoup amélioré mon quotidien.",
+              "ko": "이 앱 덕분에 제 일상이 많이 나아졌어요."
+            }
+          ]
+        },
+        {
+          "fr": "à peine",
+          "ipa": "/a pɛn/",
+          "pos": "부사구",
+          "category": "B1 어휘",
+          "meaning": "겨우, 간신히 / (à peine ... que ...) ~하자마자 …하다",
+          "tip": "'거의 ~하지 못하다'는 아슬아슬한 느낌이에요. à peine + 과거분사로 '~하자마자'를 만들고, 뒤에 que를 붙여 'À peine était-il arrivé qu'il a appelé'처럼 써요. 말할 때는 'À peine arrivé, il a appelé'로 줄여도 통해요.",
+          "examples": [
+            {
+              "fr": "J'ai à peine eu le temps de manger.",
+              "ko": "밥 먹을 시간이 겨우 있었어요."
+            },
+            {
+              "fr": "Il gagne à peine le salaire minimum.",
+              "ko": "그는 겨우 최저임금을 법니다."
+            },
+            {
+              "fr": "À peine arrivé, il a commencé à travailler.",
+              "ko": "도착하자마자 그는 일을 시작했어요."
+            }
+          ]
+        },
+        {
+          "fr": "En tout cas",
+          "ipa": "/ɑ̃ tu ka/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "어쨌든, 아무튼 / 적어도 (확실치는 않아도 이건 분명해요)",
+          "tip": "'en fait'(사실은)와 헷갈리기 쉬운데, en tout cas는 앞의 이야기를 정리하며 '어쨌든 결론은' 하고 넘어갈 때 써요. 확답하기 어려울 때 '적어도 ~는 확실해요'라는 뜻으로도 자주 써요.",
+          "examples": [
+            {
+              "fr": "En tout cas, merci de m'avoir prévenu.",
+              "ko": "어쨌든 미리 알려 줘서 고마워요."
+            },
+            {
+              "fr": "Je ne sais pas encore, mais en tout cas je te tiens au courant.",
+              "ko": "아직은 모르지만 어쨌든 알려 줄게요."
+            },
+            {
+              "fr": "En tout cas, ce n'est pas moi qui ai décidé.",
+              "ko": "어쨌든 그건 제가 정한 게 아니에요."
+            }
+          ]
+        },
+        {
+          "fr": "Tout à fait",
+          "ipa": "/tu.t‿a fɛ/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "완전히 그래요, 맞아요 / 아주, 전적으로",
+          "tip": "상대 말에 강하게 동의할 때는 'Tout à fait !' 한 마디로 끝나요. 'tout à fait d'accord'(전적으로 동의해요)로도 자주 쓰고, 형용사 앞에서는 'tout à fait normal'처럼 '아주'라는 강조어가 돼요. 반대로 부드럽게 반대할 때는 'Pas tout à fait'(완전히 그렇진 않아요)로 말해요.",
+          "examples": [
+            {
+              "fr": "— C'est votre première visite ? — Tout à fait.",
+              "ko": "— 처음 오신 거예요? — 네, 맞아요."
+            },
+            {
+              "fr": "Je suis tout à fait d'accord avec vous.",
+              "ko": "전적으로 동의해요."
+            },
+            {
+              "fr": "C'est tout à fait normal de poser la question.",
+              "ko": "그런 질문을 하는 건 아주 당연해요."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
