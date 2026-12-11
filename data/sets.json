@@ -1306,6 +1306,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 12,
+      "date": "2026-12-12",
+      "label": "12/12 (토)",
+      "name": "꽁꽁브흐 12번째 세트",
+      "words": [
+        {
+          "fr": "envisager",
+          "ipa": "/ɑ̃.vi.za.ʒe/",
+          "pos": "동사 (1군)",
+          "category": "B1 어휘",
+          "meaning": "고려하다, 염두에 두다 / (할까 하고) 생각하다, 계획하다",
+          "tip": "envisager de + 동사원형은 '~할까 생각 중이다', envisager qch는 '어떤 가능성을 머리에 두다'예요. 아직 정하지 않고 저울질하는 단계라서 décider(결정하다)와 달라요.",
+          "examples": [
+            {
+              "fr": "Nous envisageons de partir en voyage au printemps.",
+              "ko": "우리는 봄에 여행을 갈까 생각하고 있어요."
+            },
+            {
+              "fr": "Il faut envisager toutes les possibilités avant de décider.",
+              "ko": "결정하기 전에 모든 가능성을 고려해야 해요."
+            },
+            {
+              "fr": "J'envisage de suivre des cours du soir l'année prochaine.",
+              "ko": "내년에 저녁 강좌를 들을까 생각 중이에요."
+            }
+          ]
+        },
+        {
+          "fr": "désormais",
+          "ipa": "/de.zɔʁ.mɛ/",
+          "pos": "부사",
+          "category": "B1 어휘",
+          "meaning": "이제부터는, 앞으로는 (지금 이 시점을 경계로)",
+          "tip": "autrefois(예전에는)의 반대편에 있는 말이에요. actuellement이 '지금 이 순간의 상태'라면, désormais는 '이제부터는 달라진다'는 변화의 뉘앙스를 담아요.",
+          "examples": [
+            {
+              "fr": "Désormais, les réunions auront lieu le lundi matin.",
+              "ko": "이제부터 회의는 월요일 오전에 열립니다."
+            },
+            {
+              "fr": "Il a arrêté de fumer ; désormais, il court tous les matins.",
+              "ko": "그는 담배를 끊었고 이제는 매일 아침 달려요."
+            },
+            {
+              "fr": "Désormais, je vérifie mes messages avant de sortir.",
+              "ko": "이제부터는 나가기 전에 메시지를 확인하려고 해요."
+            }
+          ]
+        },
+        {
+          "fr": "fiable",
+          "ipa": "/fjabl/",
+          "pos": "형용사",
+          "category": "B1 어휘",
+          "meaning": "믿을 만한, 신뢰할 수 있는 / (기계·자료가) 정확한",
+          "tip": "사람·정보·기계에 모두 쓸 수 있어요. 동사 faire confiance à(믿다)와 짝으로 기억하고, 반대는 peu fiable(믿기 어려운)로 자주 말해요.",
+          "examples": [
+            {
+              "fr": "Ce site n'est pas très fiable pour les horaires de train.",
+              "ko": "이 사이트는 기차 시간을 믿기에는 별로예요."
+            },
+            {
+              "fr": "C'est une collègue fiable : on peut compter sur elle.",
+              "ko": "믿을 만한 동료예요. 그녀에게 기댈 수 있어요."
+            },
+            {
+              "fr": "Ce modèle est fiable et pas trop cher.",
+              "ko": "이 모델은 믿을 만하고 값도 그리 비싸지 않아요."
+            }
+          ]
+        },
+        {
+          "fr": "Ça tombe bien",
+          "ipa": "/sa tɔ̃b bjɛ̃/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "마침 잘됐네요 (상대의 제안·상황이 내 일정이나 필요와 맞아떨어질 때)",
+          "tip": "우연히 때가 맞았을 때 던지는 한 마디예요. 반대로 '지금은 좀 곤란한데'는 Ça tombe mal이라고 해요.",
+          "examples": [
+            {
+              "fr": "— Je passe te voir demain ? — Oui, ça tombe bien, je serai chez moi.",
+              "ko": "— 내일 너 보러 갈까? — 응, 마침 잘됐다, 나 집에 있을 거야."
+            },
+            {
+              "fr": "Ça tombe bien, j'allais justement t'appeler.",
+              "ko": "마침 잘됐네요, 때마침 전화하려던 참이었어요."
+            },
+            {
+              "fr": "Tu cherches un appartement ? Ça tombe bien, le mien se libère le mois prochain.",
+              "ko": "집 구해요? 마침 잘됐네요, 제 집이 다음 달에 비거든요."
+            }
+          ]
+        },
+        {
+          "fr": "Tenez-moi au courant",
+          "ipa": "/tə.ne mwa o ku.ʁɑ̃/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "진행 상황을 알려 주세요, 소식 주세요",
+          "tip": "존댓말은 Tenez-moi au courant, 친구에게는 Tiens-moi au courant이에요. 내가 알려 주는 쪽이면 주어를 바꿔 Je vous tiendrai au courant(제가 알려 드릴게요)라고 해요.",
+          "examples": [
+            {
+              "fr": "Tenez-moi au courant de la décision, s'il vous plaît.",
+              "ko": "결정이 나면 알려 주세요."
+            },
+            {
+              "fr": "Je vous tiendrai au courant dès que j'aurai des nouvelles.",
+              "ko": "소식이 들어오는 대로 알려 드릴게요."
+            },
+            {
+              "fr": "— Je vais appeler le service. — D'accord, tenez-moi au courant.",
+              "ko": "— 제가 그 부서에 전화해 볼게요. — 네, 상황 알려 주세요."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
