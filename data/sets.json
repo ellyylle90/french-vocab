@@ -1424,6 +1424,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 13,
+      "date": "2026-12-13",
+      "label": "12/13 (일)",
+      "name": "꽁꽁브흐 13번째 세트",
+      "words": [
+        {
+          "fr": "échéance",
+          "ipa": "/e.ʃe.ɑ̃s/",
+          "pos": "명사 (여성)",
+          "category": "B1 어휘",
+          "meaning": "기한, 납부 기한 / (일이 닥치는) 정해진 시점",
+          "tip": "날짜가 딱 정해진 '마감일·납부일'을 가리켜요. délai가 '남은 기간'이라는 점과 구분하면 헷갈리지 않아요.",
+          "examples": [
+            {
+              "fr": "La première échéance du prêt est en janvier.",
+              "ko": "대출 첫 상환일은 1월이에요."
+            },
+            {
+              "fr": "Il faut rendre le dossier avant l'échéance du 15 décembre.",
+              "ko": "서류는 12월 15일 기한 전에 내야 해요."
+            },
+            {
+              "fr": "Le loyer arrive à échéance le 5 de chaque mois.",
+              "ko": "월세 납부일은 매달 5일이에요."
+            }
+          ]
+        },
+        {
+          "fr": "manquer de",
+          "ipa": "/mɑ̃.ke də/",
+          "pos": "동사구 (manquer + de)",
+          "category": "B1 어휘",
+          "meaning": "~이 부족하다, ~이 모자라다 (시간·돈·경험·자신감 등)",
+          "tip": "사람을 그리워할 때는 manquer à를 써서 'Tu me manques'(네가 그리워)처럼 주어와 대상이 뒤집혀요. 물건·시간이 모자랄 때는 manquer de예요.",
+          "examples": [
+            {
+              "fr": "Nous manquons de temps pour terminer le rapport.",
+              "ko": "보고서를 끝내기에는 시간이 모자라요."
+            },
+            {
+              "fr": "Elle manque de confiance en elle quand elle parle en public.",
+              "ko": "그녀는 사람들 앞에서 말할 때 자신감이 부족해요."
+            },
+            {
+              "fr": "Ce quartier manque de transports en commun le soir.",
+              "ko": "이 동네는 저녁에 대중교통이 부족해요."
+            }
+          ]
+        },
+        {
+          "fr": "davantage",
+          "ipa": "/da.vɑ̃.taʒ/",
+          "pos": "부사",
+          "category": "B1 어휘",
+          "meaning": "더, 더욱, 더 많이 (plus보다 격식 있는 느낌)",
+          "tip": "plus 대신 쓰면 조금 더 격식 있는 말투가 돼요. 'davantage de + 명사'로 수량을 비교하고, 문장 끝에 단독으로도 자주 놓아요.",
+          "examples": [
+            {
+              "fr": "Il faudrait davantage de temps pour bien faire.",
+              "ko": "제대로 하려면 시간이 더 필요해요."
+            },
+            {
+              "fr": "J'aimerais en savoir davantage sur ce poste.",
+              "ko": "그 자리에 대해 더 알고 싶어요."
+            },
+            {
+              "fr": "Elle travaille davantage depuis qu'elle a changé d'équipe.",
+              "ko": "그녀는 팀을 옮긴 뒤로 더 많이 일해요."
+            }
+          ]
+        },
+        {
+          "fr": "Ça vous dérangerait de… ?",
+          "ipa": "/sa vu de.ʁɑ̃.ʒə.ʁɛ də/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "~해 주실 수 있을까요?, ~해 주시면 실례가 안 될까요? (정중한 부탁)",
+          "tip": "déranger(방해하다)를 조건법으로 써서 '혹시 폐가 되지 않는다면'이라는 완곡한 부탁이 돼요. 친구에게는 Ça te dérangerait de…로 바꿔요.",
+          "examples": [
+            {
+              "fr": "Ça vous dérangerait de fermer la fenêtre ?",
+              "ko": "창문 좀 닫아 주실 수 있을까요?"
+            },
+            {
+              "fr": "Ça vous dérangerait de me rappeler demain matin ?",
+              "ko": "내일 아침에 다시 전화 주실 수 있을까요?"
+            },
+            {
+              "fr": "— Ça te dérangerait de m'aider cinq minutes ? — Pas du tout, j'arrive.",
+              "ko": "— 5분만 도와줄 수 있어? — 전혀, 금방 갈게."
+            }
+          ]
+        },
+        {
+          "fr": "Je vous en prie",
+          "ipa": "/ʒə vu.zɑ̃ pʁi/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "천만에요 (고맙다는 말에) / 어서 하세요, 괜찮아요 (허락·양보)",
+          "tip": "Merci에 답할 때 가장 흔하고, '먼저 하세요'라고 양보할 때도 써요. 친구끼리는 Je t'en prie, 아주 편하게는 Il n'y a pas de quoi라고 해요.",
+          "examples": [
+            {
+              "fr": "— Merci pour votre aide. — Je vous en prie, c'était normal.",
+              "ko": "— 도와주셔서 고마워요. — 천만에요, 당연한 일이죠."
+            },
+            {
+              "fr": "— Je peux m'asseoir ici ? — Je vous en prie.",
+              "ko": "— 여기 앉아도 될까요? — 그럼요, 앉으세요."
+            },
+            {
+              "fr": "— Pardon, je suis en retard. — Je vous en prie, entrez.",
+              "ko": "— 죄송해요, 늦었어요. — 괜찮아요, 들어오세요."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
