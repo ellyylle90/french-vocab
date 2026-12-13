@@ -1542,6 +1542,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 14,
+      "date": "2026-12-14",
+      "label": "12/14 (월)",
+      "name": "꽁꽁브흐 14번째 세트",
+      "words": [
+        {
+          "fr": "atteindre",
+          "ipa": "/a.tɛ̃dʁ/",
+          "pos": "동사",
+          "category": "B1 어휘",
+          "meaning": "(장소에) 도달하다, 이르다 / (수준·목표에) 달하다, 이루다",
+          "tip": "atteindre + 장소는 '도착하다', atteindre + 수준·목표는 '달하다·이루다'로 둘 다 써요. arriver보다 '결과에 닿았다'는 느낌이 강해요.",
+          "examples": [
+            {
+              "fr": "Nous avons atteint la gare juste avant le départ du train.",
+              "ko": "우리는 기차가 출발하기 직전에 역에 도착했어요."
+            },
+            {
+              "fr": "Les prix ont atteint un niveau très élevé cette année.",
+              "ko": "올해 물가가 아주 높은 수준에 이르렀어요."
+            },
+            {
+              "fr": "Il travaille dur pour atteindre son objectif.",
+              "ko": "그는 목표를 이루기 위해 열심히 일해요."
+            }
+          ]
+        },
+        {
+          "fr": "se méfier de",
+          "ipa": "/sə me.fje də/",
+          "pos": "대명동사구 (se méfier + de)",
+          "category": "B1 어휘",
+          "meaning": "~을 경계하다, ~을 조심하다 (믿지 않고 대비하다)",
+          "tip": "de를 꼭 붙여요(se méfier de quelqu'un / de quelque chose). faire confiance à(~을 믿다)와 반대말이라 짝으로 외우면 좋아요.",
+          "examples": [
+            {
+              "fr": "Méfiez-vous des offres trop intéressantes sur Internet.",
+              "ko": "인터넷에서 너무 솔깃한 제안은 조심하세요."
+            },
+            {
+              "fr": "Je me méfie de ce vendeur : il promet beaucoup.",
+              "ko": "저 판매자는 경계해요. 약속만 많이 하잖아요."
+            },
+            {
+              "fr": "Il faut se méfier de la fatigue quand on conduit la nuit.",
+              "ko": "밤에 운전할 때는 피로를 조심해야 해요."
+            }
+          ]
+        },
+        {
+          "fr": "bien que",
+          "ipa": "/bjɛ̃ kə/",
+          "pos": "접속사 (+ 접속법)",
+          "category": "B1 어휘",
+          "meaning": "비록 ~이지만, ~에도 불구하고",
+          "tip": "뒤에 반드시 접속법(subjonctif)을 써요: bien qu'il fasse, bien que ce soit. 뜻이 같은 malgré는 명사와 함께 써서 형태가 달라요.",
+          "examples": [
+            {
+              "fr": "Bien qu'il fasse froid, elle sort courir chaque matin.",
+              "ko": "추운데도 그녀는 매일 아침 달리기를 하러 나가요."
+            },
+            {
+              "fr": "Nous allons visiter la ville bien que la météo soit mauvaise.",
+              "ko": "날씨가 좋지 않지만 우리는 도시를 둘러볼 거예요."
+            },
+            {
+              "fr": "Bien que je comprenne votre point de vue, je ne peux pas accepter.",
+              "ko": "말씀은 이해하지만 받아들일 수는 없어요."
+            }
+          ]
+        },
+        {
+          "fr": "C'est noté",
+          "ipa": "/sɛ nɔ.te/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "알겠습니다, 확인했어요 (적어 두었다는 뜻에서 나온 짧은 대답)",
+          "tip": "업무 메시지·통화에서 '네, 기억해 두겠습니다'로 가장 간단히 답할 때 써요. 조금 더 격식 있게는 C'est bien noté라고 해요.",
+          "examples": [
+            {
+              "fr": "— La réunion est avancée à neuf heures. — C'est noté, merci.",
+              "ko": "— 회의가 9시로 앞당겨졌어요. — 알겠습니다, 고맙습니다."
+            },
+            {
+              "fr": "C'est noté : je vous envoie le document avant vendredi.",
+              "ko": "알겠습니다, 금요일 전에 문서를 보내 드릴게요."
+            },
+            {
+              "fr": "— Il faudra réserver la salle. — C'est noté.",
+              "ko": "— 회의실을 예약해야 해요. — 알겠습니다."
+            }
+          ]
+        },
+        {
+          "fr": "À votre place, …",
+          "ipa": "/a vɔtʁ plas/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "제가 당신이라면 … (조언할 때 여는 말)",
+          "tip": "뒤에는 조건법을 써요: je prendrais, j'attendrais. 친구에게는 À ta place로 바꾸고, 격식 있게는 Si j'étais vous로도 말해요.",
+          "examples": [
+            {
+              "fr": "À votre place, je prendrais le train plutôt que l'avion.",
+              "ko": "제가 당신이라면 비행기보다 기차를 탈 거예요."
+            },
+            {
+              "fr": "À votre place, j'en parlerais directement au responsable.",
+              "ko": "제가 당신이라면 담당자에게 직접 이야기하겠어요."
+            },
+            {
+              "fr": "— Je ne sais pas quoi faire. — À ta place, j'attendrais encore un jour.",
+              "ko": "— 어떻게 해야 할지 모르겠어. — 내가 너라면 하루만 더 기다릴래."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
