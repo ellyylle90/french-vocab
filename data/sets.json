@@ -1660,6 +1660,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 15,
+      "date": "2026-12-15",
+      "label": "12/15 (화)",
+      "name": "꽁꽁브흐 15번째 세트",
+      "words": [
+        {
+          "fr": "souligner",
+          "ipa": "/su.li.ɲe/",
+          "pos": "동사",
+          "category": "B1 어휘",
+          "meaning": "밑줄을 긋다 / (말·글에서) 강조하다",
+          "tip": "종이에 '밑줄 긋기'와 말로 '강조하기' 두 뜻이에요. 회의·메일에서는 « Je voudrais souligner que… »(한 가지 강조하고 싶습니다) 형태로 자주 쓰고, mettre en évidence도 비슷한 뜻이에요.",
+          "examples": [
+            {
+              "fr": "Soulignez les mots que vous ne comprenez pas.",
+              "ko": "이해하지 못하는 단어에 밑줄을 그으세요."
+            },
+            {
+              "fr": "Le directeur a souligné l'importance de la ponctualité.",
+              "ko": "부장님은 시간을 지키는 것의 중요성을 강조했어요."
+            },
+            {
+              "fr": "Je voudrais souligner un point avant de conclure.",
+              "ko": "마무리하기 전에 한 가지는 꼭 짚고 싶습니다."
+            }
+          ]
+        },
+        {
+          "fr": "mettre en place",
+          "ipa": "/mɛtʁ ɑ̃ plas/",
+          "pos": "동사구 (mettre en place)",
+          "category": "B1 어휘",
+          "meaning": "(제도·시설·절차를) 마련하다, 도입하다, 갖추다",
+          "tip": "무언가를 준비해서 '갖춰 놓다'는 느낌이라 새 제도·시스템·규칙에 잘 써요(mettre en place un système, des règles). 명사형은 mise en place(준비·구축)예요.",
+          "examples": [
+            {
+              "fr": "Nous avons mis en place un nouveau système de réservation.",
+              "ko": "우리는 새 예약 시스템을 도입했어요."
+            },
+            {
+              "fr": "Il faut mettre en place des règles claires dès le début.",
+              "ko": "처음부터 명확한 규칙을 마련해야 해요."
+            },
+            {
+              "fr": "La mise en place du projet prendra deux mois.",
+              "ko": "프로젝트 준비에는 두 달이 걸릴 거예요."
+            }
+          ]
+        },
+        {
+          "fr": "contrairement à",
+          "ipa": "/kɔ̃.tʁɛʁ.mɑ̃ a/",
+          "pos": "전치사구 (contrairement à + 명사)",
+          "category": "B1 어휘",
+          "meaning": "~와 달리, ~에 반해서",
+          "tip": "뒤에는 명사만 와요(contrairement à l'année dernière). « contrairement à ce que je pensais »(~라고 생각했던 것과 달리)도 자주 써요. 뒤에 문장이 오면 alors que나 tandis que를 써요.",
+          "examples": [
+            {
+              "fr": "Contrairement à l'année dernière, les prix ont baissé.",
+              "ko": "작년과 달리 물가가 내렸어요."
+            },
+            {
+              "fr": "Contrairement à ce que je pensais, le magasin était ouvert.",
+              "ko": "생각했던 것과 달리 가게는 문을 열고 있었어요."
+            },
+            {
+              "fr": "Il est très calme, contrairement à son frère.",
+              "ko": "그는 형과 달리 아주 차분해요."
+            }
+          ]
+        },
+        {
+          "fr": "Peu importe",
+          "ipa": "/pø ɛ̃.pɔʁt/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "아무래도 좋아요, 상관없어요, 무엇이든 괜찮아요",
+          "tip": "선택지를 정해 주지 않아도 될 때 가볍게 던지는 말이에요. « Peu importe ce qu'il dit. »처럼 뒤에 절을 붙이면 '그가 뭐라 하든'이 돼요. 격식 있게는 Cela m'est égal이에요.",
+          "examples": [
+            {
+              "fr": "— On se retrouve à six ou à sept heures ? — Peu importe, dis-moi.",
+              "ko": "— 6시에 볼까, 7시에 볼까? — 아무 때나 좋아, 정해서 알려 줘."
+            },
+            {
+              "fr": "Peu importe la place, je veux juste voir le match.",
+              "ko": "자리는 어디든 상관없어요, 그냥 경기를 보고 싶어요."
+            },
+            {
+              "fr": "Peu importe ce qu'il dit, je reste sur ma décision.",
+              "ko": "그가 뭐라고 하든 저는 제 결정을 지킬 거예요."
+            }
+          ]
+        },
+        {
+          "fr": "Je vous laisse",
+          "ipa": "/ʒə vu lɛs/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "(통화·대화를 마치며) 그럼 이만 끊겠습니다, 이만 가보겠습니다",
+          "tip": "전화를 끊기 전, 또는 먼저 자리를 뜰 때 쓰는 인사예요. 친구에게는 Je te laisse로 바꾸고, « Je vous laisse, bonne journée ! »처럼 인사말을 붙이면 자연스러워요.",
+          "examples": [
+            {
+              "fr": "— Merci pour ces informations. — Je vous laisse, bonne journée !",
+              "ko": "— 정보 감사합니다. — 그럼 이만 끊겠습니다, 좋은 하루 보내세요!"
+            },
+            {
+              "fr": "Je vous laisse discuter et je reviens dans dix minutes.",
+              "ko": "두 분 이야기하세요, 저는 10분 뒤에 올게요."
+            },
+            {
+              "fr": "Bon, je te laisse, on s'appelle demain.",
+              "ko": "그럼 나 이만 갈게, 내일 전화할게."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
