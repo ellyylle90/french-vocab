@@ -1778,6 +1778,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 16,
+      "date": "2026-12-16",
+      "label": "12/16 (수)",
+      "name": "꽁꽁브흐 16번째 세트",
+      "words": [
+        {
+          "fr": "prévoir",
+          "ipa": "/pʁe.vwaʁ/",
+          "pos": "동사",
+          "category": "B1 어휘",
+          "meaning": "예상하다 / 미리 준비하다, 마련해 두다",
+          "tip": "'앞을 내다보는' 동사예요. 날씨·시간을 예상할 때도, 필요한 것을 미리 챙길 때도 써요. 명사는 prévision(예상), 예상 밖의 일은 imprévu, '~할 작정이다'는 prévoir de + 동사원형이에요.",
+          "examples": [
+            {
+              "fr": "Normalement, il faut prévoir deux heures pour le trajet.",
+              "ko": "보통 이동 시간은 두 시간으로 잡아야 해요."
+            },
+            {
+              "fr": "Je n'avais pas prévu qu'il pleuvrait aujourd'hui.",
+              "ko": "오늘 비가 올 줄은 예상하지 못했어요."
+            },
+            {
+              "fr": "Nous prévoyons de partir tôt pour éviter les embouteillages.",
+              "ko": "막히는 길을 피하려고 일찍 출발할 예정이에요."
+            }
+          ]
+        },
+        {
+          "fr": "malentendu",
+          "ipa": "/ma.lɑ̃.tɑ̃.dy/",
+          "pos": "명사 (남성)",
+          "category": "B1 어휘",
+          "meaning": "오해, 잘못 알아들음",
+          "tip": "mal(잘못) + entendu(들린)에서 온 말이에요. '오해가 있다'는 il y a un malentendu, '오해를 풀다'는 dissiper(또는 lever) un malentendu라고 해요. 사람을 탓하지 않고 상황을 정리할 때 쓰기 좋은 단어예요.",
+          "examples": [
+            {
+              "fr": "Il y a eu un malentendu sur l'heure du rendez-vous.",
+              "ko": "약속 시간에 대해 오해가 있었어요."
+            },
+            {
+              "fr": "Pour éviter tout malentendu, je vous envoie le programme par écrit.",
+              "ko": "오해가 없도록 일정을 글로 보내 드릴게요."
+            },
+            {
+              "fr": "Tout ça n'était qu'un malentendu, ne vous inquiétez pas.",
+              "ko": "그건 그냥 오해였을 뿐이에요, 걱정 마세요."
+            }
+          ]
+        },
+        {
+          "fr": "aboutir",
+          "ipa": "/a.bu.tiʁ/",
+          "pos": "동사",
+          "category": "B1 어휘",
+          "meaning": "(협상·계획이) 성사되다, 결실을 맺다 / aboutir à ~한 결과에 이르다",
+          "tip": "오래 걸린 일이 마침내 '결과까지 도달하다'는 뜻이에요. aboutir à + 명사로 '~라는 결과가 되다', 반대말은 échouer(실패하다)예요. « ça n'aboutit à rien »은 '아무 성과도 없다'는 말이에요.",
+          "examples": [
+            {
+              "fr": "Après trois réunions, les négociations ont abouti à un accord.",
+              "ko": "세 번의 회의 끝에 협상이 합의에 이르렀어요."
+            },
+            {
+              "fr": "Tous nos efforts ont fini par aboutir.",
+              "ko": "우리의 모든 노력이 마침내 결실을 맺었어요."
+            },
+            {
+              "fr": "Sans financement, ce projet risque de ne pas aboutir.",
+              "ko": "자금이 없으면 이 프로젝트는 성사되기 어려울 거예요."
+            }
+          ]
+        },
+        {
+          "fr": "Est-ce que ça vous convient ?",
+          "ipa": "/ɛs kə sa vu kɔ̃.vjɛ̃/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "이렇게 하면 괜찮으세요? (날짜·시간·조건이) 괜찮으신가요?",
+          "tip": "상대에게 일정이나 조건을 제안하고 확인받을 때 쓰는 정중한 표현이에요. 동사 convenir(적합하다)를 써서 « Cette date ne vous convient pas ? »처럼 부정으로도 자주 물어요. 친구에게는 « Ça te va ? »가 편해요.",
+          "examples": [
+            {
+              "fr": "— Je vous propose mardi à dix heures. Est-ce que ça vous convient ? — Oui, parfait.",
+              "ko": "— 화요일 10시로 제안드릴게요. 괜찮으세요? — 네, 좋습니다."
+            },
+            {
+              "fr": "Voici le devis. Est-ce que ça vous convient ?",
+              "ko": "견적서입니다. 이대로 괜찮으실까요?"
+            },
+            {
+              "fr": "Si cette date ne vous convient pas, dites-le-moi, on peut décaler.",
+              "ko": "이 날짜가 안 맞으시면 말씀해 주세요, 미룰 수 있어요."
+            }
+          ]
+        },
+        {
+          "fr": "Je m'en occupe",
+          "ipa": "/ʒə mɑ̃.nɔ.kyp/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "제가 처리할게요, 제가 맡을게요",
+          "tip": "s'occuper de + 명사(~를 맡다)를 대명사 en으로 줄인 말이에요. 이미 이야기된 일을 '내가 할게'라고 할 때 딱이에요. 과거형은 « Je m'en suis occupé(e) », 친구에게는 « Je m'en occupe » 그대로 써도 돼요.",
+          "examples": [
+            {
+              "fr": "— Qui appelle le client ? — Je m'en occupe.",
+              "ko": "— 누가 고객에게 전화할까요? — 제가 할게요."
+            },
+            {
+              "fr": "Ne vous inquiétez pas, je m'en occupe tout de suite.",
+              "ko": "걱정 마세요, 제가 바로 처리할게요."
+            },
+            {
+              "fr": "Je m'en occupe et je vous tiens au courant.",
+              "ko": "제가 맡아서 처리하고 결과 알려 드릴게요."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
