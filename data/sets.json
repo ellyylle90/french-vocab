@@ -1896,6 +1896,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 17,
+      "date": "2026-12-17",
+      "label": "12/17 (목)",
+      "name": "꽁꽁브흐 17번째 세트",
+      "words": [
+        {
+          "fr": "constater",
+          "ipa": "/kɔ̃s.ta.te/",
+          "pos": "동사",
+          "category": "B1 어휘",
+          "meaning": "확인하다, (직접 보고) 알게 되다 / 지적하다",
+          "tip": "눈으로 직접 보거나 사실을 확인해서 '알게 되다'라는 뜻이에요. « Je constate que… »는 '…인 것 같네요, …라는 걸 알겠어요'라고 상황을 짚을 때 자주 써요. 명사는 un constat(확인, 실태)이에요.",
+          "examples": [
+            {
+              "fr": "Nous avons constaté une erreur dans la facture.",
+              "ko": "청구서에서 오류를 발견했어요."
+            },
+            {
+              "fr": "Je constate que la livraison a encore du retard.",
+              "ko": "배송이 또 늦어지고 있는 것 같네요."
+            },
+            {
+              "fr": "Il faut constater les dégâts avant de réparer.",
+              "ko": "고치기 전에 피해 상황을 확인해야 해요."
+            }
+          ]
+        },
+        {
+          "fr": "obtenir",
+          "ipa": "/ɔp.tə.niʁ/",
+          "pos": "동사",
+          "category": "B1 어휘",
+          "meaning": "얻다, 받아 내다 / (승낙·허가를) 받다",
+          "tip": "노력하거나 요청해서 '손에 넣다'라는 느낌이에요. obtenir un rendez-vous(약속을 잡다), obtenir une réponse(답을 받다)처럼 결과·허가·정보에 자주 써요. 과거분사는 obtenu예요.",
+          "examples": [
+            {
+              "fr": "J'ai enfin obtenu une réponse de leur part.",
+              "ko": "드디어 그쪽에서 답을 받았어요."
+            },
+            {
+              "fr": "Il est difficile d'obtenir un rendez-vous cette semaine.",
+              "ko": "이번 주에는 약속을 잡기가 어려워요."
+            },
+            {
+              "fr": "Elle a obtenu une réduction de dix pour cent.",
+              "ko": "그녀는 10퍼센트 할인을 받아 냈어요."
+            }
+          ]
+        },
+        {
+          "fr": "en revanche",
+          "ipa": "/ɑ̃ ʁə.vɑ̃ʃ/",
+          "pos": "접속부사구",
+          "category": "B1 어휘",
+          "meaning": "반면에, 그 대신에",
+          "tip": "앞에서 말한 것과 반대되는 점을 짚을 때 문장 앞이나 주어 뒤에 콤마와 함께 써요. 반대되는 점을 덧붙이는 말이라 « au contraire »보다 부드럽고, 회화에서는 « par contre »도 같은 뜻으로 자주 써요.",
+          "examples": [
+            {
+              "fr": "Le trajet est plus long, mais en revanche il est moins cher.",
+              "ko": "가는 길이 더 멀지만, 그 대신 더 싸요."
+            },
+            {
+              "fr": "En revanche, je n'ai pas reçu de confirmation.",
+              "ko": "반면에 확인 연락은 받지 못했어요."
+            },
+            {
+              "fr": "Ce modèle est un peu cher ; en revanche, il dure plus longtemps.",
+              "ko": "이 모델은 조금 비싸요. 대신 더 오래가요."
+            }
+          ]
+        },
+        {
+          "fr": "Si j'ai bien compris, …",
+          "ipa": "/si ʒɛ bjɛ̃ kɔ̃.pʁi/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "제가 제대로 이해했다면, … (상대 말을 확인할 때)",
+          "tip": "상대 말을 요약하거나 확인할 때 문장 앞에 붙이는 말이에요. 뒤에 « vous voulez… », « c'est… »를 이어서 되물으면 돼요. 잘 못 알아들었을 때도 이렇게 확인하면 실례가 되지 않아요.",
+          "examples": [
+            {
+              "fr": "Si j'ai bien compris, le paiement est dû avant vendredi.",
+              "ko": "제가 제대로 이해했다면, 결제는 금요일 전까지인 거죠?"
+            },
+            {
+              "fr": "Si j'ai bien compris, vous préférez reporter la réunion.",
+              "ko": "제가 이해한 게 맞다면, 회의를 미루길 원하시는 거죠?"
+            },
+            {
+              "fr": "Si j'ai bien compris, il n'y a pas de frais supplémentaires.",
+              "ko": "제가 이해한 바로는 추가 요금은 없나요?"
+            }
+          ]
+        },
+        {
+          "fr": "Je reviens vers vous",
+          "ipa": "/ʒə ʁə.vjɛ̃ vɛʁ vu/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "다시 연락드릴게요, 확인하고 다시 말씀드릴게요",
+          "tip": "지금은 답을 못 드리지만 나중에 확인해서 연락하겠다고 할 때 쓰는 표현이에요. 현재형 그대로 '나중에'의 뜻을 나타내요. 더 정중하게는 « Je reviens vers vous dès que possible »(가능한 빨리), « Je reviendrai vers vous »(연락드리겠습니다)라고 해요.",
+          "examples": [
+            {
+              "fr": "Je vérifie et je reviens vers vous d'ici demain.",
+              "ko": "확인해 보고 내일까지 다시 연락드릴게요."
+            },
+            {
+              "fr": "Je reviens vers vous dès que j'ai la réponse.",
+              "ko": "답이 나오는 대로 다시 말씀드릴게요."
+            },
+            {
+              "fr": "Merci pour votre patience, je reviens vers vous très vite.",
+              "ko": "기다려 주셔서 감사해요, 곧 다시 연락드릴게요."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
