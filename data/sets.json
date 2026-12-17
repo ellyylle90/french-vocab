@@ -2014,6 +2014,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 18,
+      "date": "2026-12-18",
+      "label": "12/18 (금)",
+      "name": "꽁꽁브흐 18번째 세트",
+      "words": [
+        {
+          "fr": "pourtant",
+          "ipa": "/puʁ.tɑ̃/",
+          "pos": "접속부사",
+          "category": "B1 어휘",
+          "meaning": "그런데도, 그럼에도 불구하고, 하지만",
+          "tip": "앞에서 말한 사실과 기대가 어긋날 때 쓰는 '그런데도'예요. cependant보다 입말에서 자주 쓰고, 문장 맨 앞이나 주어 뒤에 콤마와 함께 놓아요.",
+          "examples": [
+            {
+              "fr": "J'ai appelé trois fois ; pourtant, personne n'a répondu.",
+              "ko": "세 번이나 전화했는데도 아무도 받지 않았어요."
+            },
+            {
+              "fr": "Il dit qu'il est fatigué, pourtant il continue à travailler.",
+              "ko": "그는 피곤하다고 말하면서도 계속 일해요."
+            },
+            {
+              "fr": "Ce restaurant est petit ; pourtant, il est toujours plein.",
+              "ko": "이 식당은 작은데도 항상 만석이에요."
+            }
+          ]
+        },
+        {
+          "fr": "s'habituer à",
+          "ipa": "/sa.bi.tɥe a/",
+          "pos": "대명동사구 (s'habituer à)",
+          "category": "B1 어휘",
+          "meaning": "~에 익숙해지다, ~에 적응하다",
+          "tip": "s'habituer à + 명사 / 동사원형. '~에 익숙하다'는 상태는 être habitué(e) à, '익숙해지다'는 변화라서 s'habituer à를 써요. 과거형은 « elle s'est habituée »처럼 être를 써요.",
+          "examples": [
+            {
+              "fr": "Je m'habitue peu à peu à mon nouveau quartier.",
+              "ko": "새 동네에 조금씩 익숙해지고 있어요."
+            },
+            {
+              "fr": "Il faut s'habituer à conduire à gauche.",
+              "ko": "왼쪽에서 운전하는 것에 익숙해져야 해요."
+            },
+            {
+              "fr": "Elle s'est vite habituée à travailler avec l'équipe.",
+              "ko": "그녀는 팀과 함께 일하는 것에 금방 적응했어요."
+            }
+          ]
+        },
+        {
+          "fr": "éviter de",
+          "ipa": "/e.vi.te də/",
+          "pos": "동사구 (éviter de)",
+          "category": "B1 어휘",
+          "meaning": "~하지 않도록 피하다, ~을 피하다",
+          "tip": "éviter de + 동사원형은 '~하지 않도록 하다', éviter + 명사는 '~을 피하다'예요. « Évitez de… »라고 하면 명령보다 부드러운 조언이나 부탁이 돼요.",
+          "examples": [
+            {
+              "fr": "Il faut éviter de manger trop tard le soir.",
+              "ko": "밤에 너무 늦게 먹는 건 피해야 해요."
+            },
+            {
+              "fr": "Évitez de laisser vos bagages sans surveillance.",
+              "ko": "짐을 감시 없이 두지 않도록 하세요."
+            },
+            {
+              "fr": "Pour éviter le stress, elle prépare tout à l'avance.",
+              "ko": "스트레스를 피하려고 그녀는 모든 걸 미리 준비해요."
+            }
+          ]
+        },
+        {
+          "fr": "Pas de souci",
+          "ipa": "/pa də su.si/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "문제없어요, 걱정 마세요, 괜찮아요",
+          "tip": "가볍게 승낙하거나 상대를 안심시킬 때 쓰는 말이에요. « Pas de problème »와 같은 뜻이고, « souci »는 '걱정, 문제'라는 뜻이에요. 회화에서는 « Pas de souci »가 더 자연스러워요.",
+          "examples": [
+            {
+              "fr": "— Tu peux venir à quinze heures ? — Pas de souci, j'y serai.",
+              "ko": "— 3시에 올 수 있어요? — 문제없어요, 갈게요."
+            },
+            {
+              "fr": "Pas de souci, je vous envoie le document tout de suite.",
+              "ko": "걱정 마세요, 바로 서류 보내 드릴게요."
+            },
+            {
+              "fr": "— Merci d'avoir prévenu. — Pas de souci, c'est normal.",
+              "ko": "— 알려 주셔서 감사해요. — 괜찮아요, 당연한 거죠."
+            }
+          ]
+        },
+        {
+          "fr": "Je vais y réfléchir",
+          "ipa": "/ʒə vɛ i ʁe.fle.ʃiʁ/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "생각해 볼게요",
+          "tip": "바로 답하지 않고 좀 더 생각해 보겠다고 할 때 쓰는 말이에요. « y »가 '그 일'을 가리켜서 이 말만으로 뜻이 통해요. « J'y réfléchis »도 같은 뜻이에요.",
+          "examples": [
+            {
+              "fr": "Merci pour votre proposition, je vais y réfléchir.",
+              "ko": "제안해 주셔서 감사해요, 생각해 볼게요."
+            },
+            {
+              "fr": "C'est une décision importante ; je vais y réfléchir avant de répondre.",
+              "ko": "중요한 결정이라서 답하기 전에 생각해 볼게요."
+            },
+            {
+              "fr": "Je vais y réfléchir et je vous donne ma réponse demain.",
+              "ko": "생각해 보고 내일 답을 드릴게요."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
