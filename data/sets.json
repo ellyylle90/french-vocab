@@ -2132,6 +2132,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 19,
+      "date": "2026-12-19",
+      "label": "12/19 (토)",
+      "name": "꽁꽁브흐 19번째 세트",
+      "words": [
+        {
+          "fr": "d'ailleurs",
+          "ipa": "/da.jœʁ/",
+          "pos": "접속부사",
+          "category": "B1 어휘",
+          "meaning": "게다가, 덧붙여 말하자면 / 그런데 (화제를 보태어)",
+          "tip": "앞에서 한 말에 정보를 하나 더 보탤 때 쓰는 '게다가, 그런데요'예요. '사실은'이라고 앞말을 정정하는 en fait와 달리, 앞말을 보충하는 느낌이에요. 문장 맨 앞에 두거나 주어 뒤에 콤마와 함께 놓아요.",
+          "examples": [
+            {
+              "fr": "Ce quartier est très calme ; d'ailleurs, il y a un parc juste à côté.",
+              "ko": "이 동네는 아주 조용해요. 게다가 바로 옆에 공원도 있어요."
+            },
+            {
+              "fr": "Je n'ai pas eu le temps de préparer la réunion ; d'ailleurs, il me manquait des documents.",
+              "ko": "회의를 준비할 시간이 없었어요. 게다가 서류도 몇 개 빠져 있었고요."
+            },
+            {
+              "fr": "Tu devrais prendre un parapluie ; d'ailleurs, il commence à pleuvoir.",
+              "ko": "우산을 챙기는 게 좋겠어요. 그런데 벌써 비가 오기 시작했네요."
+            }
+          ]
+        },
+        {
+          "fr": "se dépêcher",
+          "ipa": "/sə de.pɛ.ʃe/",
+          "pos": "대명동사",
+          "category": "B1 어휘",
+          "meaning": "서두르다, 빨리 하다",
+          "tip": "'~하느라 서두르다'는 se dépêcher de + 동사원형이에요. 명령형은 Dépêche-toi ! / Dépêchez-vous !이고, 복합과거는 je me suis dépêché(e)처럼 être를 써요. 시간에 쫓기는 상태를 말하는 être pressé(e)와 달리 서두르는 행동을 가리켜요.",
+          "examples": [
+            {
+              "fr": "Je dois me dépêcher, sinon je vais rater mon train.",
+              "ko": "서둘러야 해요, 안 그러면 기차를 놓칠 거예요."
+            },
+            {
+              "fr": "Dépêchez-vous, le magasin ferme dans dix minutes !",
+              "ko": "서두르세요, 가게가 10분 뒤에 문을 닫아요!"
+            },
+            {
+              "fr": "Elle s'est dépêchée de finir son rapport avant la réunion.",
+              "ko": "그녀는 회의 전에 보고서를 끝내려고 서둘렀어요."
+            }
+          ]
+        },
+        {
+          "fr": "se souvenir de",
+          "ipa": "/sə suv.niʁ də/",
+          "pos": "대명동사구 (se souvenir de)",
+          "category": "B1 어휘",
+          "meaning": "~을 기억하다, ~을 떠올리다",
+          "tip": "명사가 오면 de가 꼭 필요해요(se souvenir de son nom). 문장을 이어 붙일 때는 se souvenir que + 문장, '~한 것'을 가리킬 때는 se souvenir de ce que + 문장을 써요. de 없이 명사를 바로 받는 se rappeler(qch)와 헷갈리니 주의하세요. 복합과거는 je me suis souvenu(e).",
+          "examples": [
+            {
+              "fr": "Tu te souviens du nom du restaurant où on est allés ?",
+              "ko": "우리가 갔던 식당 이름 기억나요?"
+            },
+            {
+              "fr": "Je me souviens très bien de ce jour-là.",
+              "ko": "그날을 아주 잘 기억하고 있어요."
+            },
+            {
+              "fr": "Il ne se souvient plus où il a garé sa voiture.",
+              "ko": "그는 차를 어디에 세웠는지 더 이상 기억나지 않아요."
+            }
+          ]
+        },
+        {
+          "fr": "Ça te dit de… ?",
+          "ipa": "/sa tə di də/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "~할래?, ~하는 게 어때? (가볍게 제안하기)",
+          "tip": "친구나 가까운 사이에는 Ça te dit de + 동사원형 ?, 윗사람이나 처음 보는 사람에게는 Ça vous dit de… ?라고 해요. 응할 때는 Oui, ça me dit ! / Avec plaisir !, 사양할 때는 Non, pas vraiment. / Pas trop, désolé(e).처럼 말해요.",
+          "examples": [
+            {
+              "fr": "Ça te dit d'aller au cinéma ce soir ?",
+              "ko": "오늘 저녁에 영화 보러 갈래?"
+            },
+            {
+              "fr": "On a fini tôt ; ça vous dit de prendre un café ?",
+              "ko": "일찍 끝났는데, 커피 한잔하실래요?"
+            },
+            {
+              "fr": "— Ça te dit de venir au marché avec moi ? — Oui, ça me dit !",
+              "ko": "— 나랑 시장 가는 게 어때? — 응, 좋아!"
+            }
+          ]
+        },
+        {
+          "fr": "C'est dommage",
+          "ipa": "/sɛ dɔ.maʒ/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "아쉽다, 안타깝다, 유감이다",
+          "tip": "이미 일어난 아쉬운 일에 반응할 때 쓰는 말이에요. 가볍게는 Dommage !만으로도 '아쉽다!'가 되고, C'est dommage que + 접속법(~라니 아쉽네요)으로도 써요. Quel dommage !는 조금 더 강하게 아쉬움을 나타내요.",
+          "examples": [
+            {
+              "fr": "— Je ne peux pas venir à la fête samedi. — Ah, c'est dommage !",
+              "ko": "— 토요일 파티에 못 가게 됐어요. — 아, 아쉽네요!"
+            },
+            {
+              "fr": "C'est dommage que tu ne puisses pas rester plus longtemps.",
+              "ko": "더 오래 머물지 못하다니 아쉽네요."
+            },
+            {
+              "fr": "— Le cinéma est complet ce soir. — Dommage ! On y va demain ?",
+              "ko": "— 오늘 밤 영화관이 다 찼대요. — 아쉽네! 내일 갈까?"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
