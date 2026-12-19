@@ -2250,6 +2250,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 20,
+      "date": "2026-12-20",
+      "label": "12/20 (일)",
+      "name": "꽁꽁브흐 20번째 세트",
+      "words": [
+        {
+          "fr": "profiter de",
+          "ipa": "/pʁɔ.fi.te də/",
+          "pos": "동사구 (profiter de)",
+          "category": "B1 어휘",
+          "meaning": "~을 즐기다, ~을 누리다 / ~을 이용하다, 활용하다",
+          "tip": "뒤에 명사가 오면 de가 꼭 붙어요(profiter du beau temps). '~하는 김에/이 기회에'는 profiter de l'occasion pour + 동사원형이에요. 사람을 목적어로 쓰면 '이용해먹다'는 부정적인 뉘앙스가 되니 주의하세요.",
+          "examples": [
+            {
+              "fr": "On a profité du beau temps pour faire une longue promenade.",
+              "ko": "날씨가 좋아서 긴 산책을 즐겼어요."
+            },
+            {
+              "fr": "Profitez de votre séjour pour visiter les petits villages.",
+              "ko": "머무시는 동안 작은 마을들도 둘러보세요."
+            },
+            {
+              "fr": "J'ai profité de l'occasion pour lui poser la question.",
+              "ko": "그 김에 그에게 질문을 했어요."
+            }
+          ]
+        },
+        {
+          "fr": "oser",
+          "ipa": "/o.ze/",
+          "pos": "동사",
+          "category": "B1 어휘",
+          "meaning": "감히 ~하다, 용기를 내어 ~하다",
+          "tip": "oser + 동사원형으로 '감히 ~하다'예요. 부정문 Je n'ose pas lui demander는 '물어볼 용기가 안 나요'처럼 망설임을 나타내고, Tu n'oses pas ?는 '못 하겠어?' 하고 살짝 부추기는 말이에요.",
+          "examples": [
+            {
+              "fr": "Je n'ose pas lui dire la vérité.",
+              "ko": "그에게 사실을 말할 용기가 안 나요."
+            },
+            {
+              "fr": "Comment as-tu osé dire ça devant tout le monde ?",
+              "ko": "어떻게 모두 앞에서 감히 그런 말을 했어?"
+            },
+            {
+              "fr": "Elle a osé poser la question en pleine réunion.",
+              "ko": "그녀는 회의 한복판에서 과감하게 질문했어요."
+            }
+          ]
+        },
+        {
+          "fr": "remarquer",
+          "ipa": "/ʁə.maʁ.ke/",
+          "pos": "동사",
+          "category": "B1 어휘",
+          "meaning": "눈치채다, 알아차다 / (말로) 지적하다",
+          "tip": "'알아차리다'는 remarquer + 명사 또는 remarquer que + 문장이에요. 누군가에게 무엇을 짚어 주는 건 faire remarquer qch à qn, 남의 눈에 띄는 건 se faire remarquer예요.",
+          "examples": [
+            {
+              "fr": "Je n'ai pas remarqué que la porte était ouverte.",
+              "ko": "문이 열려 있는 걸 못 봤어요."
+            },
+            {
+              "fr": "Elle m'a fait remarquer que j'avais oublié ma carte.",
+              "ko": "그녀가 내가 카드를 잊었다고 짚어 줬어요."
+            },
+            {
+              "fr": "Il a remarqué tout de suite que quelque chose n'allait pas.",
+              "ko": "그는 뭔가 잘못됐다는 걸 바로 눈치챘어요."
+            }
+          ]
+        },
+        {
+          "fr": "Je me demandais si…",
+          "ipa": "/ʒə mə də.mɑ̃.dɛ si/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "혹시 ~인지 궁금해서요, ~할 수 있을지 여쭤보려고요 (공손하게 묻기)",
+          "tip": "부탁이나 질문을 바로 던지지 않고 완곡하게 꺼낼 때 쓰는 도입 말이에요. 뒤에는 반과거(demandais)를 쓰고, 친한 사이에는 si tu pouvais…, 윗사람에게는 si vous pourriez…처럼 조건법을 이어요.",
+          "examples": [
+            {
+              "fr": "Je me demandais si vous pourriez m'aider avec ce formulaire.",
+              "ko": "혹시 이 서류 작성을 도와주실 수 있으실지 여쭤봐요."
+            },
+            {
+              "fr": "Je me demandais si le magasin était encore ouvert.",
+              "ko": "가게가 아직 문을 열었는지 궁금해서요."
+            },
+            {
+              "fr": "Je me demandais si tu pouvais me prêter ton chargeur.",
+              "ko": "혹시 충전기 좀 빌려줄 수 있는지 궁금해서."
+            }
+          ]
+        },
+        {
+          "fr": "On dirait que…",
+          "ipa": "/ɔ̃ di.ʁɛ kə/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "~인 것 같아, ~인 모양이야, ~처럼 보여",
+          "tip": "눈으로 보이거나 짐작되는 모습을 '~인 것 같아'라고 말할 때 쓰는 구어 표현이에요. 뒤에는 문장이 와요(On dirait qu'il va pleuvoir). '~처럼 보여'라는 비유는 on dirait + 명사(On dirait un chat.)로 써요.",
+          "examples": [
+            {
+              "fr": "On dirait que tu as passé une longue journée.",
+              "ko": "오늘 하루가 길었나 봐."
+            },
+            {
+              "fr": "On dirait qu'il va pleuvoir d'un moment à l'autre.",
+              "ko": "곧 비가 올 것 같아."
+            },
+            {
+              "fr": "Ce gâteau est si léger : on dirait un petit nuage !",
+              "ko": "이 케이크 너무 가벼워서 꼭 작은 구름 같아!"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
