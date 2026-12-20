@@ -2368,6 +2368,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 21,
+      "date": "2026-12-21",
+      "label": "12/21 (월)",
+      "name": "꽁꽁브흐 21번째 세트",
+      "words": [
+        {
+          "fr": "grâce à",
+          "ipa": "/ɡʁɑ.s a/",
+          "pos": "전치사구 (grâce à + 명사)",
+          "category": "B1 어휘",
+          "meaning": "~덕분에, ~의 도움으로 (좋은 결과를 만든 원인)",
+          "tip": "좋은 결과가 나온 원인에 써요. 부정적인 결과에는 à cause de를 써서 같은 '때문에'라도 느낌이 정반대예요. 뒤에는 명사가 오고, 동사를 쓰려면 grâce au fait que + 문장처럼 풀어 써요.",
+          "examples": [
+            {
+              "fr": "Grâce à votre aide, j'ai pu finir le dossier à temps.",
+              "ko": "도와주신 덕분에 서류를 제때 끝낼 수 있었어요."
+            },
+            {
+              "fr": "Grâce aux transports en commun, on gagne du temps chaque matin.",
+              "ko": "대중교통 덕분에 매일 아침 시간을 아껴요."
+            },
+            {
+              "fr": "Il a réussi son examen grâce à un travail régulier.",
+              "ko": "그는 꾸준히 공부한 덕분에 시험에 합격했어요."
+            }
+          ]
+        },
+        {
+          "fr": "se tromper",
+          "ipa": "/sə tʁɔ̃.pe/",
+          "pos": "대명동사",
+          "category": "B1 어휘",
+          "meaning": "틀리다, 잘못 알다, 착각하다 / (se tromper de + 명사) ~을 잘못 잡다, ~을 헷갈리다",
+          "tip": "'내가 틀렸어'는 Je me suis trompé(e), '그건 잘못이야'는 C'est une erreur예요. 무엇을 잘못 잡았는지 밝힐 때는 se tromper de + 명사(se tromper de date, se tromper de numéro)로 써요.",
+          "examples": [
+            {
+              "fr": "Excusez-moi, je me suis trompé de numéro de chambre.",
+              "ko": "죄송해요, 방 번호를 잘못 알았어요."
+            },
+            {
+              "fr": "Ne t'inquiète pas, tout le monde peut se tromper.",
+              "ko": "걱정 마, 누구나 실수할 수 있어."
+            },
+            {
+              "fr": "Si je ne me trompe pas, la réunion commence à dix heures.",
+              "ko": "제 기억이 틀리지 않다면, 회의는 10시에 시작해요."
+            }
+          ]
+        },
+        {
+          "fr": "supporter",
+          "ipa": "/sy.pɔʁ.te/",
+          "pos": "동사",
+          "category": "B1 어휘",
+          "meaning": "견디다, 참다 / (~을) 받아들이다, 용납하다",
+          "tip": "부정문 Je ne supporte pas…로 '~을 정말 못 참겠어요'라는 뜻이 가장 흔해요. 뒤에는 명사나 동사원형(Je ne supporte pas d'attendre)이 와요. 스포츠 이야기에서는 '응원하다'라는 뜻도 돼요.",
+          "examples": [
+            {
+              "fr": "Je ne supporte pas le bruit de la rue le matin.",
+              "ko": "아침에 거리 소음을 정말 못 참겠어요."
+            },
+            {
+              "fr": "Cette chaleur est trop forte : je ne peux plus la supporter.",
+              "ko": "이 더위가 너무 심해서 더는 못 견디겠어요."
+            },
+            {
+              "fr": "Toute l'équipe supporte ce club depuis des années.",
+              "ko": "팀 전체가 몇 년째 이 클럽을 응원하고 있어요."
+            }
+          ]
+        },
+        {
+          "fr": "Ça y est",
+          "ipa": "/sa jɛ/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "됐다, 끝났다 / 드디어 됐어! (기다리던 일이 일어났을 때)",
+          "tip": "일이 끝났을 때나 기다리던 변화가 드디어 일어났을 때 '됐다, 됐어!' 하고 던지는 말이에요. 확인하듯 Ça y est, tu as fini ?라고 하면 '다 끝난 거야?'라는 뜻이 돼요.",
+          "examples": [
+            {
+              "fr": "Ça y est, j'ai enfin envoyé le message !",
+              "ko": "됐다, 드디어 메시지를 보냈어!"
+            },
+            {
+              "fr": "Ça y est, le train arrive.",
+              "ko": "드디어 기차가 오네."
+            },
+            {
+              "fr": "Ça y est, tu as terminé ton rapport ?",
+              "ko": "다 됐어? 보고서 끝냈어?"
+            }
+          ]
+        },
+        {
+          "fr": "Qu'est-ce que vous en pensez ?",
+          "ipa": "/kɛs kə vu.z‿ɑ̃ pɑ̃.se/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "그것에 대해 어떻게 생각하세요?, 어때요?",
+          "tip": "en은 앞에서 나온 사안이나 제안을 가리켜요. 회의나 결정을 앞두고 의견을 구할 때 자주 쓰고, 친한 사이에서는 Qu'est-ce que tu en penses ? 또는 Tu en penses quoi ?라고 더 편하게 말해요.",
+          "examples": [
+            {
+              "fr": "Voici notre plan pour le mois prochain. Qu'est-ce que vous en pensez ?",
+              "ko": "다음 달 계획입니다. 어떻게 생각하세요?"
+            },
+            {
+              "fr": "J'ai changé la date de la réunion. Qu'est-ce que vous en pensez ?",
+              "ko": "회의 날짜를 바꿨어요. 어떻게 생각하세요?"
+            },
+            {
+              "fr": "Qu'est-ce que vous en pensez : on y va maintenant ou plus tard ?",
+              "ko": "지금 갈까요, 아니면 좀 있다 갈까요? 어떻게 생각하세요?"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
