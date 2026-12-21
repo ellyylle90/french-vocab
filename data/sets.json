@@ -2486,6 +2486,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 22,
+      "date": "2026-12-22",
+      "label": "12/22 (화)",
+      "name": "꽁꽁브흐 22번째 세트",
+      "words": [
+        {
+          "fr": "renoncer à",
+          "ipa": "/ʁə.nɔ̃.se a/",
+          "pos": "동사구 (renoncer à + 명사/동사원형)",
+          "category": "B1 어휘",
+          "meaning": "포기하다, 단념하다 / (~할) 생각을 접다",
+          "tip": "renoncer à + 명사나 동사원형으로 '~을 포기하다, ~하지 않기로 하다'라고 해요. 과거분사는 renoncé이고, 부정문 Je n'ai pas renoncé à…는 '아직 포기하지 않았어요'라는 뜻이 돼요. 일상 말투에서는 abandonner를 더 많이 써요.",
+          "examples": [
+            {
+              "fr": "Je ne renonce pas à trouver une solution.",
+              "ko": "저는 해결책을 찾는 것을 포기하지 않아요."
+            },
+            {
+              "fr": "Il a renoncé à acheter cette voiture, elle était trop chère.",
+              "ko": "그는 그 차가 너무 비싸서 사는 것을 포기했어요."
+            },
+            {
+              "fr": "Nous devons parfois renoncer à nos habitudes pour avancer.",
+              "ko": "우리는 가끔 앞으로 나아가기 위해 привычки를 포기해야 해요."
+            }
+          ]
+        },
+        {
+          "fr": "décevoir",
+          "ipa": "/de.sə.vwaʁ/",
+          "pos": "동사 (불규칙: déçu, il déçoit)",
+          "category": "B1 어휘",
+          "meaning": "실망시키다, 기대에 어긋나다 / (être déçu(e)) 실망하다",
+          "tip": "현재형은 il déçoit, nous décevons처럼 ç를 넣어 발음을 지켜요. 과거분사 déçu는 être와 함께 써서 Je suis déçu(e) '실망했어요'가 돼요. 물건이나 결과가 주어일 때도 Le résultat m'a déçu처럼 말할 수 있어요.",
+          "examples": [
+            {
+              "fr": "Je ne veux pas vous décevoir, je vais faire de mon mieux.",
+              "ko": "실망시켜 드리고 싶지 않아서 최선을 다할게요."
+            },
+            {
+              "fr": "Le film était moins intéressant que prévu, j'ai été un peu déçu.",
+              "ko": "영화가 예상보다 덜 흥미로워서 조금 실망했어요."
+            },
+            {
+              "fr": "Ils ont promis de ne plus décevoir leurs clients.",
+              "ko": "그들은 더 이상 고객을 실망시키지 않겠다고 약속했어요."
+            }
+          ]
+        },
+        {
+          "fr": "notamment",
+          "ipa": "/nɔ.ta.mɑ̃/",
+          "pos": "부사",
+          "category": "B1 어휘",
+          "meaning": "특히, 그중에서도, 무엇보다도 (여러 예 중 하나를 콕 집어)",
+          "tip": "'특히'라는 뜻은 surtout와 같지만 notamment는 안내문·회의·보고처럼 격식 있는 말투에서 더 많이 써요. 앞에 나온 내용을 예로 풀어 줄 때 J'ai visité plusieurs pays, notamment le Japon.처럼 자주 쓰여요.",
+          "examples": [
+            {
+              "fr": "Plusieurs collègues sont malades, notamment dans l'équipe du matin.",
+              "ko": "여러 동료가 아픈데, 특히 아침 팀 쪽이요."
+            },
+            {
+              "fr": "Ce logiciel est utile pour plusieurs tâches, notamment la création de présentations.",
+              "ko": "이 프로그램은 여러 작업에 유용한데, 특히 발표 자료를 만들 때 좋아요."
+            },
+            {
+              "fr": "La réunion a abordé plusieurs sujets, notamment le budget et le planning.",
+              "ko": "회의에서는 여러 주제를 다뤘어요, 특히 예산과 일정을요."
+            }
+          ]
+        },
+        {
+          "fr": "On fait comme ça",
+          "ipa": "/ɔ̃ fɛ kɔm sa/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "그렇게 합시다, 그렇게 해요 (둘이 정한 방법에 찬성할 때)",
+          "tip": "일정이나 방법을 정한 뒤 '좋아, 그렇게 가자'라고 마무리할 때 쓰는 말이에요. Je suis d'accord보다 훨씬 가볍고 편하게 들려요. 격식 있는 자리에서는 C'est entendu.라고 해요.",
+          "examples": [
+            {
+              "fr": "On se retrouve devant la gare à neuf heures ? — D'accord, on fait comme ça !",
+              "ko": "9시에 역 앞에서 만날까요? — 좋아요, 그렇게 해요!"
+            },
+            {
+              "fr": "Tu envoies le message et je prépare le document ? On fait comme ça.",
+              "ko": "네가 메시지를 보내고 내가 문서를 준비할까? 그렇게 하자."
+            },
+            {
+              "fr": "Le chef a proposé une autre date et toute l'équipe a dit : on fait comme ça.",
+              "ko": "팀장이 다른 날짜를 제안했고 팀 전체가 '그렇게 하죠'라고 했어요."
+            }
+          ]
+        },
+        {
+          "fr": "Pourriez-vous répéter, s'il vous plaît ?",
+          "ipa": "/pu.ʁje vu ʁe.pe.te s‿il vu plɛ/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "다시 한 번 말씀해 주시겠어요? (잘 안 들렸을 때 정중하게)",
+          "tip": "통화나 화상회의에서 잘 안 들릴 때 쓰는 공손한 표현이에요. 친한 사이에서는 Tu peux répéter ? 또는 Pardon ?이라고 짧게 말하고, 조금 더 가볍게는 Vous pouvez répéter ?도 흔해요.",
+          "examples": [
+            {
+              "fr": "Pourriez-vous répéter, s'il vous plaît ? La connexion est mauvaise.",
+              "ko": "다시 한 번 말씀해 주시겠어요? 연결이 안 좋아서요."
+            },
+            {
+              "fr": "Pardon, pourriez-vous répéter, s'il vous plaît ? Je n'ai pas bien entendu le numéro.",
+              "ko": "죄송해요, 다시 한 번 말씀해 주시겠어요? 번호를 잘 못 들었어요."
+            },
+            {
+              "fr": "Pourriez-vous répéter, s'il vous plaît ? Je n'ai pas bien compris le dernier point.",
+              "ko": "다시 한 번 말씀해 주시겠어요? 마지막 부분을 잘 이해하지 못했어요."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
