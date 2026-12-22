@@ -2604,6 +2604,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 23,
+      "date": "2026-12-23",
+      "label": "12/23 (수)",
+      "name": "꽁꽁브흐 23번째 세트",
+      "words": [
+        {
+          "fr": "faire face à",
+          "ipa": "/fɛʁ fas a/",
+          "pos": "동사구 (faire face à + 명사)",
+          "category": "B1 어휘",
+          "meaning": "마주하다, 맞서다, (문제·상황에) 대처하다",
+          "tip": "어려운 일이나 상대를 앞에 두고 '맞서다, 대처하다'라고 할 때 써요. 현재형은 Je fais face à, nous faisons face à이고 과거분사는 fait예요. '처리하다'라는 뜻에는 gérer나 s'occuper de도 자주 써요.",
+          "examples": [
+            {
+              "fr": "Nous devons faire face à un problème imprévu.",
+              "ko": "우리는 예상치 못한 문제에 맞서야 해요."
+            },
+            {
+              "fr": "L'entreprise fait face à une forte concurrence.",
+              "ko": "그 회사는 치열한 경쟁에 직면해 있어요."
+            },
+            {
+              "fr": "Comment faites-vous face au stress au travail ?",
+              "ko": "직장에서 스트레스는 어떻게 대처하세요?"
+            }
+          ]
+        },
+        {
+          "fr": "se douter de",
+          "ipa": "/sə du.te də/",
+          "pos": "동사구 (se douter de + 명사 / se douter que + 문장)",
+          "category": "B1 어휘",
+          "meaning": "짐작하다, 눈치채다, (~일 거라고) 생각하다",
+          "tip": "douter de가 '~을 의심하다'라면 se douter de는 '어떤 일이 있을 거라고 짐작하다, 감이 오다'라는 뜻이에요. se douter que + 직설법으로도 쓰고, '생각도 못 했다'는 ne pas se douter que로 말해요.",
+          "examples": [
+            {
+              "fr": "Je me doutais bien qu'il y aurait un problème.",
+              "ko": "문제가 생길 거라고 짐작하고 있었어요."
+            },
+            {
+              "fr": "Elle ne se doutait pas que son sac était resté dans le taxi.",
+              "ko": "그녀는 가방이 택시에 남아 있을 거라고는 생각도 못 했어요."
+            },
+            {
+              "fr": "Tu te doutes de la raison de mon appel ?",
+              "ko": "제가 전화한 이유를 짐작하시겠어요?"
+            }
+          ]
+        },
+        {
+          "fr": "un inconvénient",
+          "ipa": "/œ̃ ɛ̃.kɔ̃.ve.njɑ̃/",
+          "pos": "명사 (남성)",
+          "category": "B1 어휘",
+          "meaning": "단점, 불편한 점, 문제점",
+          "tip": "반대말은 avantage(장점)이고, '이런 점이 아쉽다'라고 부드럽게 말할 때 자주 써요. Il n'y a pas d'inconvénient à…는 '~하는 건 문제없어요'라고 허락할 때 쓰는 표현이에요.",
+          "examples": [
+            {
+              "fr": "Le seul inconvénient de cet appartement, c'est le bruit.",
+              "ko": "이 아파트의 유일한 단점은 소음이에요."
+            },
+            {
+              "fr": "Il n'y a pas d'inconvénient à décaler la réunion.",
+              "ko": "회의를 미루는 건 문제없어요."
+            },
+            {
+              "fr": "Chaque solution a ses avantages et ses inconvénients.",
+              "ko": "모든 해결책에는 장점과 단점이 있어요."
+            }
+          ]
+        },
+        {
+          "fr": "Ça me va",
+          "ipa": "/sa mə va/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "좋아요, 저는 그걸로 괜찮아요 (제안된 시간·방법·조건을 받아들일 때)",
+          "tip": "상대가 제안한 시간이나 방법이 '나에게 괜찮다'고 답할 때 쓰는 말이에요. Ça te va ? / Ça vous va ?로 묻고, Ça me va très bien.이라고 더해도 좋아요. 주어에 따라 Ça lui va, Ça nous va처럼 바뀌어요.",
+          "examples": [
+            {
+              "fr": "On se voit à six heures ? — Ça me va.",
+              "ko": "6시에 볼까요? — 좋아요."
+            },
+            {
+              "fr": "Je peux t'appeler demain matin ? — Oui, ça me va.",
+              "ko": "내일 아침에 전화해도 돼? — 응, 괜찮아."
+            },
+            {
+              "fr": "Cette date ne me va pas, on peut en choisir une autre ?",
+              "ko": "이 날짜는 저는 안 되는데, 다른 날로 정할 수 있을까요?"
+            }
+          ]
+        },
+        {
+          "fr": "C'est à vous de…",
+          "ipa": "/sɛ.t‿a vu də/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "~하실 차례예요, 당신이 ~할 차례예요 / ~해야 할 사람은 당신이에요",
+          "tip": "순서나 역할을 알려 줄 때 '이제 네 차례야, 네가 할 일이야'라고 말해요. 뒤에는 동사원형이 와요: C'est à vous de choisir. 반말은 C'est à toi de…, '우리 차례'는 C'est à nous de…예요.",
+          "examples": [
+            {
+              "fr": "C'est à vous de choisir le restaurant.",
+              "ko": "식당은 당신이 고르실 차례예요."
+            },
+            {
+              "fr": "Maintenant, c'est à toi de présenter ton idée.",
+              "ko": "이제 네가 네 생각을 발표할 차례야."
+            },
+            {
+              "fr": "Ce n'est pas à moi de décider, c'est à vous.",
+              "ko": "결정하는 건 제가 아니라 당신이에요."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
