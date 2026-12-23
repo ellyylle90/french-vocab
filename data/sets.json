@@ -2722,6 +2722,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 24,
+      "date": "2026-12-24",
+      "label": "12/24 (목)",
+      "name": "꽁꽁브흐 24번째 세트",
+      "words": [
+        {
+          "fr": "se charger de",
+          "ipa": "/sə ʃaʁ.ʒe də/",
+          "pos": "동사구 (se charger de + 명사 / 동사원형)",
+          "category": "B1 어휘",
+          "meaning": "~을 맡다, ~을 담당하다, (~하는 것을) 맡아서 하다",
+          "tip": "어떤 일을 '내가 맡아서 처리하겠다'고 할 때 써요. se charger de + 명사는 '~을 담당하다', de + 동사원형은 '~하는 것을 맡다'이고, je me charge de, nous nous chargeons de처럼 주어에 맞춰 변해요. '비용을 대다'라는 뜻도 있어요.",
+          "examples": [
+            {
+              "fr": "Je me charge de réserver les billets pour le train.",
+              "ko": "기차표 예약은 제가 맡을게요."
+            },
+            {
+              "fr": "Qui se charge de préparer la salle ?",
+              "ko": "회의실 준비는 누가 맡나요?"
+            },
+            {
+              "fr": "Ne t'inquiète pas, je me charge de tout.",
+              "ko": "걱정하지 마, 내가 다 맡아서 할게."
+            }
+          ]
+        },
+        {
+          "fr": "un justificatif",
+          "ipa": "/œ̃ ʒys.ti.fi.ka.tif/",
+          "pos": "명사 (남성)",
+          "category": "B1 어휘",
+          "meaning": "증빙 서류, 증명서, 근거 자료",
+          "tip": "행정 기관이나 회사에서 '증명할 수 있는 서류'를 요구할 때 써요. un justificatif de domicile(주소 증명서), un justificatif d'achat(구매 영수증)처럼 de로 무엇을 증명하는지 붙여요. '영수증'은 un reçu예요.",
+          "examples": [
+            {
+              "fr": "Vous devez fournir un justificatif de domicile.",
+              "ko": "주소 증명서를 제출하셔야 해요."
+            },
+            {
+              "fr": "Gardez le justificatif d'achat pour un éventuel remboursement.",
+              "ko": "혹시 모를 환불을 위해 구매 영수증을 보관하세요."
+            },
+            {
+              "fr": "Un justificatif est demandé pour toute absence.",
+              "ko": "결석할 때는 증빙 서류가 필요해요."
+            }
+          ]
+        },
+        {
+          "fr": "toutefois",
+          "ipa": "/tut.fwa/",
+          "pos": "부사",
+          "category": "B1 어휘",
+          "meaning": "하지만, 그러나, 다만",
+          "tip": "cependant과 비슷하게 앞말을 부드럽게 뒤집는 연결어예요. 문장 첫머리나 중간에 쉼표와 함께 써요: Il est tard, toutefois je vais finir ce travail. 회화에서는 mais나 quand même가 더 자주 들려요.",
+          "examples": [
+            {
+              "fr": "Le prix est intéressant, toutefois il faut vérifier les conditions.",
+              "ko": "가격은 매력적이지만, 다만 조건을 확인해야 해요."
+            },
+            {
+              "fr": "Il a promis de venir, toutefois il n'est pas encore arrivé.",
+              "ko": "그는 오겠다고 약속했지만, 아직 도착하지 않았어요."
+            },
+            {
+              "fr": "Cette méthode est simple, toutefois elle demande de la patience.",
+              "ko": "이 방법은 간단하지만, 다만 인내심이 필요해요."
+            }
+          ]
+        },
+        {
+          "fr": "Serait-il possible de… ?",
+          "ipa": "/sə.ʁɛ.t‿il pɔ.sibl də/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "~하는 것이 가능할까요?, ~해 주실 수 있을까요? (정중한 요청)",
+          "tip": "Pourriez-vous… ?보다 한층 더 정중하고 격식 있는 요청이에요. 뒤에는 동사원형이 와요: Serait-il possible de changer la date ? 이메일이나 전화로 부탁할 때 특히 잘 어울려요.",
+          "examples": [
+            {
+              "fr": "Serait-il possible de décaler le rendez-vous à vendredi ?",
+              "ko": "약속을 금요일로 미룰 수 있을까요?"
+            },
+            {
+              "fr": "Serait-il possible de recevoir une confirmation par écrit ?",
+              "ko": "서면 확인을 받을 수 있을까요?"
+            },
+            {
+              "fr": "Serait-il possible de parler un peu plus lentement ?",
+              "ko": "조금만 더 천천히 말씀해 주실 수 있을까요?"
+            }
+          ]
+        },
+        {
+          "fr": "Je préférerais…",
+          "ipa": "/ʒə pʁe.fe.ʁə.ʁɛ/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "~하는 편이 더 좋겠어요, 저는 ~하고 싶어요 (정중하게 바람을 말할 때)",
+          "tip": "Je préfère(~하는 편이 좋아요)보다 부드럽게 '이쪽이 더 낫겠다'고 말하는 조건법 표현이에요. 뒤에 동사원형이나 명사를 붙이고, Je préférerais que + 문장으로도 써요: Je préférerais qu'on en parle demain. 상대의 제안을 정중히 바꿀 때 유용해요.",
+          "examples": [
+            {
+              "fr": "Je préférerais un autre horaire, si c'est possible.",
+              "ko": "가능하다면 다른 시간이 더 좋겠어요."
+            },
+            {
+              "fr": "Je préférerais que nous en parlions demain.",
+              "ko": "그건 내일 얘기하는 편이 좋겠어요."
+            },
+            {
+              "fr": "Je préférerais payer par carte, c'est plus simple pour moi.",
+              "ko": "카드로 결제하는 편이 저는 더 편해요."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
