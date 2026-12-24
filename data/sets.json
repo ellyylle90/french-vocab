@@ -2840,6 +2840,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 25,
+      "date": "2026-12-25",
+      "label": "12/25 (금)",
+      "name": "꽁꽁브흐 25번째 세트",
+      "words": [
+        {
+          "fr": "se réjouir de",
+          "ipa": "/sə ʁe.ʒwiʁ də/",
+          "pos": "동사구 (se réjouir de + 명사 / 동사원형)",
+          "category": "B1 어휘",
+          "meaning": "~을 기대하다, ~을 매우 기뻐하다",
+          "tip": "'~하게 되어 기대된다, 기쁘다'는 뜻으로 de 뒤에 명사나 동사원형을 붙여요. je me réjouis de, nous nous réjouissons de처럼 주어에 맞춰 변하고, Je me réjouis de vous revoir처럼 기대를 담은 인사로도 자주 써요. 반대로 첫 만남의 '만나서 반가워요'는 Enchanté(e)라고 해요.",
+          "examples": [
+            {
+              "fr": "Je me réjouis de passer les fêtes avec ma famille.",
+              "ko": "가족과 명절 연휴를 보낼 생각에 벌써 기대돼요."
+            },
+            {
+              "fr": "Elle se réjouit de commencer son nouveau travail.",
+              "ko": "그녀는 새 일을 시작하게 되어 기뻐해요."
+            },
+            {
+              "fr": "Nous nous réjouissons de vous revoir bientôt.",
+              "ko": "곧 다시 뵙게 되어 기뻐요."
+            }
+          ]
+        },
+        {
+          "fr": "un bilan",
+          "ipa": "/œ̃ bi.lɑ̃/",
+          "pos": "명사 (남성)",
+          "category": "B1 어휘",
+          "meaning": "결산, 총정리, 결과 평가",
+          "tip": "한 해나 일정 기간의 결과를 한데 모아 정리하고 평가할 때 써요. faire le bilan de(총정리하다), dresser un bilan(결산하다)처럼 쓰고, 연말에는 le bilan de l'année(한 해 결산)가 흔해요. 의학에서는 '검진 결과'라는 뜻으로도 써요: faire un bilan de santé.",
+          "examples": [
+            {
+              "fr": "En fin d'année, on fait souvent le bilan de l'année.",
+              "ko": "연말이 되면 한 해를 돌아보며 결산을 하곤 해요."
+            },
+            {
+              "fr": "Le bilan de la réunion est plutôt positif.",
+              "ko": "회의 결과를 정리해 보면 꽤 긍정적이에요."
+            },
+            {
+              "fr": "Je dois présenter le bilan du projet vendredi.",
+              "ko": "금요일까지 프로젝트 결과 보고를 해야 해요."
+            }
+          ]
+        },
+        {
+          "fr": "se dérouler",
+          "ipa": "/sə de.ʁu.le/",
+          "pos": "동사 (대명사 동사)",
+          "category": "B1 어휘",
+          "meaning": "(일이) 진행되다, 열리다, 벌어지다",
+          "tip": "행사·회의·여행처럼 '일이 어떻게 진행되는지'를 말할 때 써요. 복합과거에는 être를 써서 s'est déroulée, se sont déroulés처럼 성·수에 맞춰요. tout s'est bien déroulé(모든 게 잘 진행됐어요)는 회화에서 정말 자주 들려요.",
+          "examples": [
+            {
+              "fr": "La réunion s'est bien déroulée.",
+              "ko": "회의는 순조롭게 진행됐어요."
+            },
+            {
+              "fr": "Comment se sont déroulées tes vacances ?",
+              "ko": "휴가는 어떻게 보냈어요?"
+            },
+            {
+              "fr": "Le concert se déroulera dans la salle principale.",
+              "ko": "공연은 중앙 홀에서 열릴 예정이에요."
+            }
+          ]
+        },
+        {
+          "fr": "Passez de bonnes fêtes !",
+          "ipa": "/pa.se də bɔn fɛt/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "좋은 연말 보내세요!, 즐거운 연휴 보내세요!",
+          "tip": "12월에 크리스마스와 연말 연휴를 앞두고 나누는 인사예요. 반말로는 Passe de bonnes fêtes !, 여러 사람에게는 Bonnes fêtes à tous !라고 해요. 더 직접적으로는 Joyeux Noël et bonne année !(메리 크리스마스, 새해 복 많이 받으세요!)라고 해요.",
+          "examples": [
+            {
+              "fr": "Passez de bonnes fêtes et à l'année prochaine !",
+              "ko": "좋은 연말 보내시고 내년에 봬요!"
+            },
+            {
+              "fr": "Passez de bonnes fêtes, profitez bien de vos proches !",
+              "ko": "좋은 연휴 보내시고 가까운 사람들과 즐거운 시간 보내세요!"
+            },
+            {
+              "fr": "Avant de raccrocher, elle m'a dit : « Passez de bonnes fêtes ! »",
+              "ko": "전화를 끊기 전에 그녀가 '좋은 연휴 보내세요!'라고 말했어요."
+            }
+          ]
+        },
+        {
+          "fr": "Vivement… !",
+          "ipa": "/viv.mɑ̃/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "빨리 ~했으면!, ~가 어서 왔으면 좋겠다!",
+          "tip": "간절히 기다리는 것을 짧고 힘 있게 외칠 때 써요. 뒤에 명사나 문장을 그대로 붙여요: Vivement vendredi !(빨리 금요일이 왔으면!), Vivement les vacances !(얼른 휴가 가고 싶다!). 일상 대화에서 특히 자주 들려요.",
+          "examples": [
+            {
+              "fr": "Vivement vendredi, j'ai vraiment besoin de me reposer !",
+              "ko": "빨리 금요일이 왔으면 좋겠다, 정말 좀 쉬어야 해요!"
+            },
+            {
+              "fr": "Vivement les vacances d'hiver !",
+              "ko": "어서 겨울 방학이 왔으면 좋겠다!"
+            },
+            {
+              "fr": "Vivement ce soir, on fête Noël !",
+              "ko": "오늘 저녁이 어서 왔으면 좋겠다, 크리스마스잖아!"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
