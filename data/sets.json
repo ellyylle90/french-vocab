@@ -2958,6 +2958,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 26,
+      "date": "2026-12-26",
+      "label": "12/26 (토)",
+      "name": "꽁꽁브흐 26번째 세트",
+      "words": [
+        {
+          "fr": "un vœu",
+          "ipa": "/œ̃ vø/",
+          "pos": "명사 (남성)",
+          "category": "B1 어휘",
+          "meaning": "소원, 바람; (주로 복수) 새해 인사",
+          "tip": "'소원을 빌다'는 faire un vœu, '새해 인사를 드리다'는 présenter ses vœux라고 해요. 연말연시 카드에는 Meilleurs vœux !(새해 복 많이 받으세요!)처럼 복수형 des vœux로 짧게 쓰고, 촛불을 끌 때는 Fais un vœu !(소원 빌어 봐!)라고 말해요.",
+          "examples": [
+            {
+              "fr": "Cette année, mon vœu le plus cher est de voyager au Japon.",
+              "ko": "올해 가장 큰 소원은 일본으로 여행 가는 거예요."
+            },
+            {
+              "fr": "Elle a fait un vœu avant de souffler les bougies.",
+              "ko": "그녀는 촛불을 끄기 전에 소원을 빌었어요."
+            },
+            {
+              "fr": "Je vous présente mes meilleurs vœux pour la nouvelle année.",
+              "ko": "새해에 좋은 일만 가득하시길 빌어요."
+            }
+          ]
+        },
+        {
+          "fr": "une résolution",
+          "ipa": "/yn ʁe.zɔ.ly.sjɔ̃/",
+          "pos": "명사 (여성)",
+          "category": "B1 어휘",
+          "meaning": "결심, 다짐; 해결(책)",
+          "tip": "새해에 세우는 '다짐'은 prendre une résolution이라고 해요. 보통 복수형으로 prendre de bonnes résolutions pour la nouvelle année(새해에 좋은 다짐을 세우다)라고 많이 쓰고, 다짐을 지키는 건 tenir ses résolutions예요. '문제의 해결'이라는 뜻으로도 써요.",
+          "examples": [
+            {
+              "fr": "Cette année, j'ai pris la résolution de me coucher plus tôt.",
+              "ko": "올해는 더 일찍 자겠다고 다짐했어요."
+            },
+            {
+              "fr": "Il tient toujours ses résolutions du mois de janvier ?",
+              "ko": "그는 1월에 세운 다짐을 아직도 지키고 있나요?"
+            },
+            {
+              "fr": "Ma résolution la plus difficile, c'est d'arrêter les sucreries.",
+              "ko": "제일 어려운 다짐은 단것을 끊는 거예요."
+            }
+          ]
+        },
+        {
+          "fr": "rattraper",
+          "ipa": "/ʁa.tʁa.pe/",
+          "pos": "동사",
+          "category": "B1 어휘",
+          "meaning": "따라잡다, 만회하다; (떨어지는 것을) 붙잡다",
+          "tip": "'뒤처진 것을 따라잡다, 만회하다'라는 뜻으로 rattraper le retard(지연을 만회하다), rattraper le temps perdu(잃어버린 시간을 만회하다)처럼 자주 써요. 떨어지는 잔을 간신히 잡을 때처럼 '붙잡다'라는 뜻도 있고, 재귀형 se rattraper는 '만회하다, 다음에 되찾다'라는 뜻이에요.",
+          "examples": [
+            {
+              "fr": "Je dois rattraper tout le travail que j'ai raté cette semaine.",
+              "ko": "이번 주에 못 한 일을 다 따라잡아야 해요."
+            },
+            {
+              "fr": "Cours vite, tu vas rattraper le bus !",
+              "ko": "빨리 뛰어, 버스 따라잡을 수 있어!"
+            },
+            {
+              "fr": "On rattrapera le retard demain matin.",
+              "ko": "지연된 건 내일 아침에 만회할게요."
+            }
+          ]
+        },
+        {
+          "fr": "Prenez soin de vous.",
+          "ipa": "/pʁə.ne swɛ̃ də vu/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "몸조심하세요, 건강 잘 챙기세요",
+          "tip": "상대의 건강을 걱정하며 건네는 인사예요. 윗사람이나 여러 사람에게는 Prenez soin de vous, 친한 사이에는 Prends soin de toi라고 해요. 감기 기운이 돌 때나 먼 길을 떠나는 사람에게, 메일이나 편지의 끝맺음에도 잘 써요.",
+          "examples": [
+            {
+              "fr": "Il fait froid aujourd'hui, prenez soin de vous !",
+              "ko": "오늘 추우니까 몸조심하세요!"
+            },
+            {
+              "fr": "Bon voyage et prends soin de toi.",
+              "ko": "좋은 여행 되고 몸 잘 챙겨."
+            },
+            {
+              "fr": "Reposez-vous bien et prenez soin de vous.",
+              "ko": "푹 쉬시고 건강 잘 챙기세요."
+            }
+          ]
+        },
+        {
+          "fr": "Je suis débordé(e).",
+          "ipa": "/ʒə sɥi de.bɔʁ.de/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "일이 너무 많아 정신없어요, 너무 바빠요",
+          "tip": "할 일이 넘쳐서 '여유가 없다'는 뜻이에요. 남자는 débordé, 여자는 débordée로 철자를 맞춰요. Je suis un peu débordée en ce moment.(요즘 좀 정신없어요.), Je suis débordée de travail.(일이 너무 많아요.)처럼 쓰고, 바쁘다는 말만 할 때보다 사정을 덧붙이면 자연스러워요.",
+          "examples": [
+            {
+              "fr": "Désolée, je suis débordée cette semaine, on peut se voir la semaine prochaine ?",
+              "ko": "미안해요, 이번 주는 너무 바빠서요, 다음 주에 만날 수 있을까요?"
+            },
+            {
+              "fr": "Je suis débordée de travail en ce moment.",
+              "ko": "요즘 일이 너무 많아 정신이 없어요."
+            },
+            {
+              "fr": "Tu as l'air débordée, je peux t'aider ?",
+              "ko": "너무 바빠 보이는데, 내가 도와줄까?"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
