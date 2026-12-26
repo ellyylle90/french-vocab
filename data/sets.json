@@ -3076,6 +3076,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 27,
+      "date": "2026-12-27",
+      "label": "12/27 (일)",
+      "name": "꽁꽁브흐 27번째 세트",
+      "words": [
+        {
+          "fr": "un entretien",
+          "ipa": "/œ̃ ɑ̃.tʁə.tjɛ̃/",
+          "pos": "명사 (남성)",
+          "category": "B1 어휘",
+          "meaning": "면접, 상담; (기계·건물의) 정비, 유지",
+          "tip": "'면접'은 un entretien d'embauche, '차 정비'는 l'entretien d'une voiture라고 해요. 동사 entretenir(유지하다, 돌보다)에서 나온 말로, avoir un entretien(면접이 있다), passer un entretien(면접을 보다)처럼 자주 써요.",
+          "examples": [
+            {
+              "fr": "J'ai un entretien d'embauche mardi prochain.",
+              "ko": "다음 주 화요일에 취업 면접이 있어요."
+            },
+            {
+              "fr": "Elle a passé son entretien avec le directeur.",
+              "ko": "그녀는 책임자와 면접을 봤어요."
+            },
+            {
+              "fr": "La voiture a besoin d'un entretien avant l'hiver.",
+              "ko": "차는 겨울 전에 정비가 필요해요."
+            }
+          ]
+        },
+        {
+          "fr": "s'inscrire",
+          "ipa": "/sɛ̃s.kʁiʁ/",
+          "pos": "대명동사",
+          "category": "B1 어휘",
+          "meaning": "등록하다, 신청하다, 가입하다",
+          "tip": "s'inscrire à quelque chose(수업·시험·행사에 등록하다)처럼 à를 붙여요. 현재형은 je m'inscris, nous nous inscrivons, 과거형은 je me suis inscrit(e)라고 해요. 사이트에 가입할 때는 s'inscrire sur un site처럼 sur를 써요.",
+          "examples": [
+            {
+              "fr": "Je me suis inscrite à un cours de yoga ce mois-ci.",
+              "ko": "이번 달에 요가 수업에 등록했어요."
+            },
+            {
+              "fr": "Pour participer, il faut s'inscrire avant vendredi.",
+              "ko": "참가하려면 금요일 전에 신청해야 해요."
+            },
+            {
+              "fr": "Tu t'es déjà inscrit à la bibliothèque ?",
+              "ko": "도서관에는 이미 가입했어?"
+            }
+          ]
+        },
+        {
+          "fr": "un atout",
+          "ipa": "/œ̃ a.tu/",
+          "pos": "명사 (남성)",
+          "category": "B1 어휘",
+          "meaning": "장점, 강점, 유리한 점; (카드) 우세한 패",
+          "tip": "가지고 있으면 유리한 '강점'을 말할 때 써요. un atout pour…(~에 유리한 강점), être un atout(강점이 되다), avoir des atouts(장점이 있다)처럼 쓰고, 사람의 일반적인 장점은 une qualité라고 해요.",
+          "examples": [
+            {
+              "fr": "Le français est un vrai atout pour travailler à l'international.",
+              "ko": "프랑스어는 해외에서 일하는 데 정말 큰 강점이에요."
+            },
+            {
+              "fr": "Sa patience est son plus grand atout.",
+              "ko": "그녀의 인내심이 가장 큰 장점이에요."
+            },
+            {
+              "fr": "Parler deux langues, c'est un atout sur le marché du travail.",
+              "ko": "두 언어를 하는 건 취업 시장에서 강점이에요."
+            }
+          ]
+        },
+        {
+          "fr": "C'est pas grave.",
+          "ipa": "/sɛ pa ɡʁav/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "괜찮아요, 별거 아니에요, 신경 쓰지 마세요",
+          "tip": "상대가 사과하거나 작은 실수를 했을 때 가볍게 넘기는 말이에요. 정식 표기는 Ce n'est pas grave이지만 회화에서는 거의 C'est pas grave라고 줄여 말해요. 일이 뜻대로 안 됐을 때 '그럴 수 있지'라는 뜻으로도 써요.",
+          "examples": [
+            {
+              "fr": "Désolée pour le retard ! — C'est pas grave, on vient juste de commencer.",
+              "ko": "늦어서 미안해요! — 괜찮아요, 방금 시작했어요."
+            },
+            {
+              "fr": "Tu t'es trompé de numéro ? C'est pas grave.",
+              "ko": "번호를 잘못 눌렀다고? 괜찮아."
+            },
+            {
+              "fr": "J'ai oublié mon parapluie. — C'est pas grave, je te prête le mien.",
+              "ko": "우산을 안 가져왔어. — 괜찮아, 내 거 빌려줄게."
+            }
+          ]
+        },
+        {
+          "fr": "Je voudrais laisser un message.",
+          "ipa": "/ʒə vu.dʁɛ lɛ.se œ̃ mɛ.saʒ/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "메시지 좀 남기고 싶은데요, 전할 말이 있어요",
+          "tip": "전화를 걸었는데 찾는 사람이 없을 때 쓰는 말이에요. Je voudrais laisser un message au nom de…(~이라는 이름으로 메시지를 남기고 싶어요)처럼 이어 말하고, 자동 응답 안내에서는 Après le bip, laissez votre message.(삐 소리가 나면 메시지를 남겨 주세요.)라고 안내하기도 해요.",
+          "examples": [
+            {
+              "fr": "Bonjour, je voudrais laisser un message pour le responsable, s'il vous plaît.",
+              "ko": "안녕하세요, 책임자분께 메시지를 남기고 싶은데요."
+            },
+            {
+              "fr": "Je voudrais laisser un message : est-ce qu'elle peut me rappeler ?",
+              "ko": "메시지 좀 남기고 싶은데요, 그분이 저한테 다시 전화해 주실 수 있을까요?"
+            },
+            {
+              "fr": "Il n'est pas disponible. — Dans ce cas, je voudrais laisser un message.",
+              "ko": "지금 통화가 안 되시네요. — 그럼 메시지를 좀 남기고 싶어요."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
