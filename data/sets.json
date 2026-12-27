@@ -3194,6 +3194,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 28,
+      "date": "2026-12-28",
+      "label": "12/28 (월)",
+      "name": "꽁꽁브흐 28번째 세트",
+      "words": [
+        {
+          "fr": "un imprévu",
+          "ipa": "/œ̃ ɛ̃.pʁe.vy/",
+          "pos": "명사 (남성)",
+          "category": "B1 어휘",
+          "meaning": "예기치 못한 일, 돌발 상황, 뜻밖의 사태",
+          "tip": "계획에 없던 일이 갑자기 생겼을 때 쓰는 말이에요. avoir un imprévu(돌발 일이 생기다), en cas d'imprévu(만일의 사태에 대비해)처럼 자주 쓰고, 형용사로도 un retard imprévu(예상치 못한 지연)처럼 써요.",
+          "examples": [
+            {
+              "fr": "Désolé, j'ai eu un imprévu et je vais arriver en retard.",
+              "ko": "미안해요, 갑작스러운 일이 생겨서 좀 늦을 것 같아요."
+            },
+            {
+              "fr": "Prévoyez toujours un peu d'argent en cas d'imprévu.",
+              "ko": "돌발 상황에 대비해 항상 약간의 돈을 준비해 두세요."
+            },
+            {
+              "fr": "Avec un enfant, il faut s'attendre à des imprévus.",
+              "ko": "아이가 있으면 예기치 못한 일이 생기는 건 늘 염두에 둬야 해요."
+            }
+          ]
+        },
+        {
+          "fr": "déposer",
+          "ipa": "/de.po.ze/",
+          "pos": "동사 (1군)",
+          "category": "B1 어휘",
+          "meaning": "(서류를) 제출하다, 맡기다; (차로) 내려 주다, 내려놓다",
+          "tip": "déposer un dossier(서류를 제출하다), déposer une candidature(지원서를 내다), déposer quelqu'un(차로 태워다 주다)처럼 써요. 서류를 '찾아 가다'는 반대말은 retirer예요.",
+          "examples": [
+            {
+              "fr": "Vous pouvez déposer votre dossier à l'accueil jusqu'à 17 heures.",
+              "ko": "오후 5시까지 안내 데스크에 서류를 제출하시면 돼요."
+            },
+            {
+              "fr": "Je peux te déposer devant la gare si tu veux.",
+              "ko": "원하면 기차역 앞에 내려 줄 수 있어."
+            },
+            {
+              "fr": "Il faut déposer une pièce d'identité pour emprunter ce matériel.",
+              "ko": "이 장비를 빌리려면 신분증을 맡겨야 해요."
+            }
+          ]
+        },
+        {
+          "fr": "par rapport à",
+          "ipa": "/paʁ ʁa.pɔʁ a/",
+          "pos": "전치사구",
+          "category": "B1 어휘",
+          "meaning": "~에 비하면, ~에 비해; ~에 관해서는",
+          "tip": "비교할 대상을 뒤에 두고 par rapport à + 명사로 써요. 회화에서는 '~에 관해서는'이라는 뜻으로도 자주 쓰여요. 비슷한 비교 표현으로 comparé à가 있어요.",
+          "examples": [
+            {
+              "fr": "Par rapport à l'an dernier, les loyers ont beaucoup augmenté.",
+              "ko": "작년에 비하면 집세가 많이 올랐어요."
+            },
+            {
+              "fr": "Ce train est plus rapide par rapport au bus.",
+              "ko": "이 기차는 버스에 비해 더 빨라요."
+            },
+            {
+              "fr": "Par rapport à ce que je pensais, c'est plus facile.",
+              "ko": "내가 생각했던 것에 비하면 이게 더 쉬워요."
+            }
+          ]
+        },
+        {
+          "fr": "Je reste à votre disposition.",
+          "ipa": "/ʒə ʁɛst a vɔtʁ dis.po.zi.sjɔ̃/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "언제든 말씀해 주세요, 도움이 필요하시면 연락 주세요",
+          "tip": "이메일이나 통화를 끝낼 때 '추가로 필요한 게 있으면 언제든'이라는 뜻으로 쓰는 정중한 표현이에요. 친한 사이에서는 Je reste dispo라고 줄여 말하기도 해요.",
+          "examples": [
+            {
+              "fr": "Si vous avez d'autres questions, je reste à votre disposition.",
+              "ko": "다른 질문이 있으시면 언제든 말씀해 주세요."
+            },
+            {
+              "fr": "Merci pour votre retour rapide. Je reste à votre disposition pour la suite.",
+              "ko": "빠른 회신 감사합니다. 앞으로 진행되는 일이 있으면 언제든 말씀해 주세요."
+            },
+            {
+              "fr": "Je vous remercie. — Je reste à votre disposition, bonne journée !",
+              "ko": "감사합니다. — 언제든 말씀해 주세요, 좋은 하루 보내세요!"
+            }
+          ]
+        },
+        {
+          "fr": "Qu'est-ce qui se passe ?",
+          "ipa": "/kɛs ki sə pas/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "무슨 일이에요?, 어떻게 된 거예요?",
+          "tip": "지금 벌어지고 있는 일을 물을 때 써요. 이미 일어난 일을 물을 때는 Qu'est-ce qui s'est passé ?(무슨 일이 있었어?)라고 해요.",
+          "examples": [
+            {
+              "fr": "Tu as l'air soucieux. Qu'est-ce qui se passe ?",
+              "ko": "무슨 걱정 있는 것처럼 보이는데, 무슨 일 있어?"
+            },
+            {
+              "fr": "Qu'est-ce qui se passe ici ? Pourquoi tout le monde crie ?",
+              "ko": "여기 무슨 일이야? 왜 다들 소리치고 있어?"
+            },
+            {
+              "fr": "Excusez-moi, qu'est-ce qui se passe avec ma réservation ?",
+              "ko": "실례합니다, 제 예약에 무슨 문제가 있는 건가요?"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
