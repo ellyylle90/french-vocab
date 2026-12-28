@@ -3312,6 +3312,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 29,
+      "date": "2026-12-29",
+      "label": "12/29 (화)",
+      "name": "꽁꽁브흐 29번째 세트",
+      "words": [
+        {
+          "fr": "s'attendre à",
+          "ipa": "/sa.tɑ̃dʁ a/",
+          "pos": "동사 (대명동사)",
+          "category": "B1 어휘",
+          "meaning": "~을 예상하다, ~을 기대하다; (~을) 각오하다",
+          "tip": "s'attendre à + 명사·동사원형으로 '~이 일어날 거라고 예상하다'라는 뜻이에요. 좋은 일에는 '기대하다', 나쁜 일에는 '마음의 준비를 하다'의 느낌이 강해요. 누군가를 기다릴 때는 그냥 attendre를 써요.",
+          "examples": [
+            {
+              "fr": "Je ne m'attendais pas à ça du tout !",
+              "ko": "이럴 줄은 전혀 몰랐어요!"
+            },
+            {
+              "fr": "On s'attend à une hausse des prix cette année.",
+              "ko": "올해는 물가가 오를 것으로 예상돼요."
+            },
+            {
+              "fr": "Il faut s'attendre à un peu de retard.",
+              "ko": "조금 늦어질 수 있다고 봐야 해요."
+            }
+          ]
+        },
+        {
+          "fr": "la plupart de",
+          "ipa": "/la ply.paʁ də/",
+          "pos": "명사구 (수량 표현)",
+          "category": "B1 어휘",
+          "meaning": "대부분의, 대개의",
+          "tip": "뒤에 정관사와 함께 복수 명사를 써요: la plupart des gens, la plupart du temps(대개는). 주어로 쓰이면 동사는 복수로 맞춰요(La plupart des étudiants sont…).",
+          "examples": [
+            {
+              "fr": "La plupart des magasins ferment à 21 heures.",
+              "ko": "대부분의 가게는 9시에 문을 닫아요."
+            },
+            {
+              "fr": "La plupart du temps, je rentre chez moi à vélo.",
+              "ko": "대개 저는 자전거로 집에 돌아와요."
+            },
+            {
+              "fr": "La plupart de mes collègues travaillent à distance le vendredi.",
+              "ko": "제 동료들은 대부분 금요일에 재택근무를 해요."
+            }
+          ]
+        },
+        {
+          "fr": "un logement",
+          "ipa": "/œ̃ lɔʒ.mɑ̃/",
+          "pos": "명사 (남성)",
+          "category": "B1 어휘",
+          "meaning": "집, 주거지, 숙소",
+          "tip": "사람이 사는 '주거 공간'을 두루 이르는 말이에요. 집을 구할 때는 chercher un logement, 집세는 les frais de logement이라고 해요. maison은 집 건물, appartement는 아파트를 뜻해요.",
+          "examples": [
+            {
+              "fr": "Je cherche un logement près du centre-ville.",
+              "ko": "시내 근처에 살 집을 찾고 있어요."
+            },
+            {
+              "fr": "Le logement est petit, mais très lumineux.",
+              "ko": "집은 작지만 아주 밝아요."
+            },
+            {
+              "fr": "Le prix du logement a beaucoup augmenté dans cette ville.",
+              "ko": "이 도시는 집값이 많이 올랐어요."
+            }
+          ]
+        },
+        {
+          "fr": "Comme convenu",
+          "ipa": "/kɔm kɔ̃.və.ny/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "말씀드린 대로, 합의한 대로, 약속한 대로",
+          "tip": "이메일이나 통화 첫머리에 '앞서 얘기한 대로'를 짧게 밝힐 때 써요. Comme convenu, je vous envoie…처럼 뒤에 쉼표를 찍고 문장을 이어요. 격식 있는 자리에서는 Comme nous en avons convenu라고도 해요.",
+          "examples": [
+            {
+              "fr": "Comme convenu, je vous envoie le document en pièce jointe.",
+              "ko": "말씀드린 대로 문서를 첨부해 보내 드려요."
+            },
+            {
+              "fr": "Comme convenu, nous nous retrouvons à 14 heures.",
+              "ko": "약속한 대로 오후 2시에 만나요."
+            },
+            {
+              "fr": "Comme convenu au téléphone, la livraison aura lieu lundi.",
+              "ko": "통화에서 합의한 대로 배송은 월요일에 진행돼요."
+            }
+          ]
+        },
+        {
+          "fr": "Bon courage !",
+          "ipa": "/bɔ̃ ku.ʁaʒ/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "힘내세요!, 잘해내시길 바라요!",
+          "tip": "상대가 어려운 일이나 바쁜 일을 앞두고 있을 때 건네는 격려예요. 시험이나 힘든 업무에는 잘 어울리지만, 생일이나 합격 같은 좋은 일에는 Félicitations, Bonne continuation을 써요.",
+          "examples": [
+            {
+              "fr": "Tu as un examen demain ? Bon courage !",
+              "ko": "내일 시험이 있어? 힘내!"
+            },
+            {
+              "fr": "Bon courage pour cette semaine bien chargée !",
+              "ko": "바쁜 한 주 잘 보내세요!"
+            },
+            {
+              "fr": "Merci, et bon courage à vous aussi.",
+              "ko": "고마워요, 그리고 댁도 힘내세요."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
