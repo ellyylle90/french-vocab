@@ -3430,6 +3430,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 30,
+      "date": "2026-12-30",
+      "label": "12/30 (수)",
+      "name": "꽁꽁브흐 30번째 세트",
+      "words": [
+        {
+          "fr": "à cause de",
+          "ipa": "/a koz də/",
+          "pos": "전치사구 (원인)",
+          "category": "B1 어휘",
+          "meaning": "~때문에, ~로 인해 (부정적인 결과의 원인)",
+          "tip": "나쁜 결과의 원인을 말할 때 써요. 좋은 결과에는 grâce à(~덕분에)를 써서 짝 지어 기억하면 좋아요. 뒤에는 명사나 강세형 대명사(moi, toi…)가 와요: à cause de la pluie, à cause de moi.",
+          "examples": [
+            {
+              "fr": "Le train est en retard à cause de la neige.",
+              "ko": "눈 때문에 기차가 늦어지고 있어요."
+            },
+            {
+              "fr": "Je n'ai pas pu dormir à cause du bruit.",
+              "ko": "소음 때문에 잠을 잘 수 없었어요."
+            },
+            {
+              "fr": "On a annulé le pique-nique à cause du mauvais temps.",
+              "ko": "궂은 날씨 때문에 소풍을 취소했어요."
+            }
+          ]
+        },
+        {
+          "fr": "hésiter à",
+          "ipa": "/e.zi.te a/",
+          "pos": "동사 (à + 동사원형)",
+          "category": "B1 어휘",
+          "meaning": "~하기를 망설이다, ~할까 주저하다",
+          "tip": "hésiter à + 동사원형으로 '~할지 망설이다'를 나타내요. 둘 사이에서 고민할 때는 hésiter entre A et B를 써요. 명사 hésitation(망설임)과 함께 기억해 두면 좋아요.",
+          "examples": [
+            {
+              "fr": "J'hésite à changer de travail.",
+              "ko": "직장을 옮길지 망설이고 있어요."
+            },
+            {
+              "fr": "N'hésitez pas à me poser des questions.",
+              "ko": "질문이 있으시면 주저하지 말고 물어보세요."
+            },
+            {
+              "fr": "Il hésite à accepter cette offre.",
+              "ko": "그는 그 제안을 받아들일지 망설이고 있어요."
+            }
+          ]
+        },
+        {
+          "fr": "un objectif",
+          "ipa": "/œ̃.n‿ɔb.ʒɛk.tif/",
+          "pos": "명사 (남성)",
+          "category": "B1 어휘",
+          "meaning": "목표, 목적",
+          "tip": "목표를 세울 때는 se fixer un objectif, 목표를 이룰 때는 atteindre un objectif라고 해요. '사물'을 뜻하는 objet와 헷갈리지 않게 주의하세요.",
+          "examples": [
+            {
+              "fr": "Mon objectif est de parler français couramment.",
+              "ko": "제 목표는 프랑스어를 유창하게 말하는 거예요."
+            },
+            {
+              "fr": "Nous avons atteint notre objectif de vente ce mois-ci.",
+              "ko": "우리는 이번 달 판매 목표를 달성했어요."
+            },
+            {
+              "fr": "Elle s'est fixé un objectif : courir un marathon.",
+              "ko": "그녀는 마라톤 완주를 목표로 삼았어요."
+            }
+          ]
+        },
+        {
+          "fr": "Tout à l'heure",
+          "ipa": "/tu.t‿a l‿œʁ/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "아까, 조금 전에; 이따가, 잠시 후에",
+          "tip": "시제와 상황에 따라 과거면 '아까', 미래면 '이따가'로 해석해요. 헤어질 때 쓰는 À tout à l'heure !는 '이따 봐요!'라는 인사말이에요.",
+          "examples": [
+            {
+              "fr": "Tout à l'heure, j'ai croisé un ancien collègue dans la rue.",
+              "ko": "아까 길에서 옛 동료를 우연히 만났어요."
+            },
+            {
+              "fr": "Je te rappelle tout à l'heure.",
+              "ko": "이따가 전화할게."
+            },
+            {
+              "fr": "À tout à l'heure, je dois y aller !",
+              "ko": "이따 봐요, 가 봐야 해요!"
+            }
+          ]
+        },
+        {
+          "fr": "Ce n'est pas la peine",
+          "ipa": "/sə nɛ pa la pɛn/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "그럴 필요 없어요, 괜찮아요",
+          "tip": "상대가 굳이 하지 않아도 되는 일을 하려 할 때 정중하게 말리는 표현이에요. 편하게 말할 때는 C'est pas la peine라고 줄여요.",
+          "examples": [
+            {
+              "fr": "Ce n'est pas la peine de m'attendre, rentre chez toi.",
+              "ko": "나 기다릴 필요 없어, 먼저 집에 가."
+            },
+            {
+              "fr": "Merci, mais ce n'est pas la peine.",
+              "ko": "고맙지만 정말 괜찮아요."
+            },
+            {
+              "fr": "Ce n'est pas la peine de vous excuser, ce n'est pas grave.",
+              "ko": "사과하실 필요 없어요, 괜찮아요."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
