@@ -3548,6 +3548,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 31,
+      "date": "2026-12-31",
+      "label": "12/31 (목)",
+      "name": "꽁꽁브흐 31번째 세트",
+      "words": [
+        {
+          "fr": "le réveillon",
+          "ipa": "/lə ʁe.vɛ.jɔ̃/",
+          "pos": "명사 (남성)",
+          "category": "B1 어휘",
+          "meaning": "연말·연시 전날 밤(의 모임·식사), 성탄 전야/송구영신 모임",
+          "tip": "크리스마스 전날 밤은 le réveillon de Noël, 12월 31일 밤은 le réveillon de la Saint-Sylvestre라고 해요. 가족이나 친구와 늦게까지 먹고 마시며 보내는 자리라 'réveiller(깨우다)'와 어원이 같아요.",
+          "examples": [
+            {
+              "fr": "On passe le réveillon chez mes parents cette année.",
+              "ko": "올해는 부모님 댁에서 연말 전야를 보내요."
+            },
+            {
+              "fr": "Le réveillon de la Saint-Sylvestre commence souvent tard.",
+              "ko": "12월 31일 전야 모임은 보통 늦게 시작해요."
+            },
+            {
+              "fr": "Elle prépare un grand dîner pour le réveillon.",
+              "ko": "그녀는 연말 전야를 위해 성대한 저녁을 준비해요."
+            }
+          ]
+        },
+        {
+          "fr": "tirer les leçons de",
+          "ipa": "/ti.ʁe le lə.sɔ̃ də/",
+          "pos": "동사구 (de + 명사)",
+          "category": "B1 어휘",
+          "meaning": "~에서 교훈을 얻다, ~을 통해 배우다",
+          "tip": "지난 경험이나 실수에서 무엇을 배웠는지 말할 때 써요: tirer les leçons de ses erreurs. 수동형 les leçons tirées de…(~에서 얻은 교훈)도 뉴스나 글에서 자주 보여요.",
+          "examples": [
+            {
+              "fr": "On doit tirer les leçons de cette expérience.",
+              "ko": "우리는 이 경험에서 교훈을 얻어야 해요."
+            },
+            {
+              "fr": "Elle a tiré les leçons de son premier échec.",
+              "ko": "그녀는 첫 실패에서 교훈을 얻었어요."
+            },
+            {
+              "fr": "C'est en tirant les leçons de ses erreurs qu'on progresse.",
+              "ko": "자신의 실수에서 교훈을 얻을 때 비로소 발전하는 거예요."
+            }
+          ]
+        },
+        {
+          "fr": "tourner la page",
+          "ipa": "/tuʁ.ne la paʒ/",
+          "pos": "관용구 (동사)",
+          "category": "B1 어휘",
+          "meaning": "지난 일을 정리하다, 새 장을 열다",
+          "tip": "힘든 일이나 끝난 관계, 지나간 시기를 접고 앞으로 나아갈 때 써요. tourner une nouvelle page라고 하면 '새로운 장을 열다'라는 뜻이 한층 강해져요.",
+          "examples": [
+            {
+              "fr": "Il est temps de tourner la page et de recommencer.",
+              "ko": "이제 지난 일을 정리하고 새로 시작할 때예요."
+            },
+            {
+              "fr": "Après cette année difficile, je veux tourner la page.",
+              "ko": "힘든 한 해를 보내고 나니 이제 지난 일을 정리하고 싶어요."
+            },
+            {
+              "fr": "Elle a tourné la page et retrouvé le sourire.",
+              "ko": "그녀는 지난 일을 정리하고 미소를 되찾았어요."
+            }
+          ]
+        },
+        {
+          "fr": "Bonne année !",
+          "ipa": "/bɔ.n‿a.ne/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "새해 복 많이 받으세요!",
+          "tip": "해가 바뀐 직후 1월 초까지 나누는 인사예요. 뒤에 et bonne santé !(그리고 건강하세요!)를 붙이면 더 자연스러워요. 여러 사람에게는 Bonne année à tous !, 격식 있게는 Je vous souhaite une très bonne année !라고 해요.",
+          "examples": [
+            {
+              "fr": "Bonne année et bonne santé à vous tous !",
+              "ko": "여러분 모두 새해 복 많이 받고 건강하세요!"
+            },
+            {
+              "fr": "Bonne année, j'espère qu'on se verra encore plus souvent !",
+              "ko": "새해 복 많이 받고, 우리 더 자주 봤으면 좋겠어!"
+            },
+            {
+              "fr": "Bonne année ! Que cette nouvelle année vous apporte beaucoup de bonheur.",
+              "ko": "새해 복 많이 받으세요! 새해에는 행복이 가득하시길 바랍니다."
+            }
+          ]
+        },
+        {
+          "fr": "Je vous souhaite…",
+          "ipa": "/ʒə vu su.ɛt/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "~하시길 바랍니다, ~되시길 빌어요",
+          "tip": "격식 있게 좋은 일을 빌어 줄 때 문장을 여는 표현이에요. 뒤에 명사를 바로 붙여요: Je vous souhaite une bonne année / un bon voyage / bon courage. 반말에는 Je te souhaite…를 써요.",
+          "examples": [
+            {
+              "fr": "Je vous souhaite une excellente année.",
+              "ko": "정말 좋은 한 해 보내시길 바랍니다."
+            },
+            {
+              "fr": "Je vous souhaite un bon voyage et à bientôt !",
+              "ko": "즐거운 여행 되시길 바라고, 곧 또 뵙겠습니다!"
+            },
+            {
+              "fr": "Je te souhaite de réussir ton examen.",
+              "ko": "시험에 꼭 합격하길 바랄게."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
