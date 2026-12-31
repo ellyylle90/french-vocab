@@ -3666,6 +3666,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 32,
+      "date": "2027-01-01",
+      "label": "01/01 (금)",
+      "name": "꽁꽁브흐 32번째 세트",
+      "words": [
+        {
+          "fr": "se lancer dans",
+          "ipa": "/sə lɑ̃.se dɑ̃/",
+          "pos": "대명동사구 (se lancer dans + 명사)",
+          "category": "B1 어휘",
+          "meaning": "~에 뛰어들다, ~을 시작하다",
+          "tip": "새로운 일을 용기 내어 시작할 때 써요. 뒤에는 명사가 와요: se lancer dans un projet / dans la course à pied. 대명동사라 je me lance, tu te lances, il se lance처럼 변하고, 'Je me lance !'라고만 해도 '한번 해볼게요!'라는 뜻이 돼요.",
+          "examples": [
+            {
+              "fr": "Je me lance dans la course à pied cette année.",
+              "ko": "올해는 달리기를 시작해 보려고 해요."
+            },
+            {
+              "fr": "Elle s'est lancée dans un nouveau projet après les fêtes.",
+              "ko": "그녀는 연휴가 끝나고 새 프로젝트에 뛰어들었어요."
+            },
+            {
+              "fr": "Il s'est lancé dans l'apprentissage du français avec beaucoup d'enthousiasme.",
+              "ko": "그는 큰 열정으로 프랑스어 배우기에 뛰어들었어요."
+            }
+          ]
+        },
+        {
+          "fr": "tenir parole",
+          "ipa": "/tə.niʁ pa.ʁɔl/",
+          "pos": "동사구 (관용 표현)",
+          "category": "B1 어휘",
+          "meaning": "약속을 지키다",
+          "tip": "parole는 '말, 약속'이라는 뜻이에요. tenir(지키다)와 만나 '한 말을 지키다'가 돼요. 반대로 약속을 어기면 ne pas tenir parole, 또는 manquer à sa parole라고 해요. 'Je tiens parole.'처럼 현재형으로도 자주 써요.",
+          "examples": [
+            {
+              "fr": "Il a promis de venir et il a tenu parole.",
+              "ko": "그는 오겠다고 약속했고 그 약속을 지켰어요."
+            },
+            {
+              "fr": "Cette fois, je vais tenir parole.",
+              "ko": "이번에는 꼭 약속을 지킬게요."
+            },
+            {
+              "fr": "Tu peux lui faire confiance, elle tient toujours parole.",
+              "ko": "그녀는 늘 약속을 지키니까 믿어도 돼요."
+            }
+          ]
+        },
+        {
+          "fr": "faire le point sur",
+          "ipa": "/fɛʁ lə pwɛ̃ syʁ/",
+          "pos": "동사구 (faire le point sur + 명사)",
+          "category": "B1 어휘",
+          "meaning": "~에 대해 상황을 정리하다, 점검하다",
+          "tip": "진행 중인 일이나 생각을 한자리에서 정리하고 어디까지 왔는지 확인할 때 써요. faire le point sur un projet(~에 대해 점검하다), faire le point avec quelqu'un(누군가와 이야기하며 정리하다)처럼 써요. 원래 '점을 찍다'라는 뜻에서 나온 표현이에요.",
+          "examples": [
+            {
+              "fr": "On devrait faire le point sur notre budget.",
+              "ko": "우리 예산을 한번 점검해 보는 게 좋겠어요."
+            },
+            {
+              "fr": "Je dois faire le point avec mon chef avant de continuer.",
+              "ko": "계속하기 전에 상사와 상황을 정리해야 해요."
+            },
+            {
+              "fr": "Profitons de ce week-end pour faire le point sur nos projets.",
+              "ko": "이번 주말에 우리 계획들을 정리해 보는 시간을 가져요."
+            }
+          ]
+        },
+        {
+          "fr": "Je me suis promis de…",
+          "ipa": "/ʒə mə sɥi pʁɔ.mi də/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "~하기로 스스로 다짐했어요",
+          "tip": "promettre(약속하다)의 대명동사형 se promettre는 '스스로에게 약속하다, 다짐하다'라는 뜻이에요. 뒤에 동사원형을 붙여 Je me suis promis de + 동사원형으로 써요. 현재형은 Je me promets de…이고, 과거분사 promis는 성별에 따라 철자가 바뀌지 않아요(여성도 Je me suis promis).",
+          "examples": [
+            {
+              "fr": "Je me suis promis de lire un peu chaque soir.",
+              "ko": "매일 저녁 조금씩 책을 읽기로 스스로 다짐했어요."
+            },
+            {
+              "fr": "Je me suis promis de ne plus regarder mon téléphone au lit.",
+              "ko": "이제 침대에서 휴대폰을 보지 않기로 다짐했어요."
+            },
+            {
+              "fr": "Elle s'est promis de finir son projet avant l'été.",
+              "ko": "그녀는 여름 전에 프로젝트를 끝내기로 다짐했어요."
+            }
+          ]
+        },
+        {
+          "fr": "C'est reparti !",
+          "ipa": "/sɛ ʁə.paʁ.ti/",
+          "pos": "표현",
+          "category": "실전 회화",
+          "meaning": "다시 시작이에요!, 다시 가자!",
+          "tip": "휴식이나 중단 뒤에 일이 다시 시작될 때 쓰는 말이에요. 새해 첫날에도 'C'est reparti pour une nouvelle année !(새해에도 다시 출발!)'처럼 자주 써요. partir(출발하다)에서 온 말이라 '다시 출발!'이라는 들뜬 느낌이에요.",
+          "examples": [
+            {
+              "fr": "C'est reparti pour une nouvelle année !",
+              "ko": "새해에도 다시 힘차게 시작해요!"
+            },
+            {
+              "fr": "Les vacances sont finies, c'est reparti !",
+              "ko": "휴가도 끝났으니 다시 시작이에요!"
+            },
+            {
+              "fr": "Après une petite pause, c'est reparti !",
+              "ko": "잠깐 쉬었으니 다시 시작해요!"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
