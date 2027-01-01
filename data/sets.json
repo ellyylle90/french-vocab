@@ -3784,6 +3784,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": 33,
+      "date": "2027-01-02",
+      "label": "01/02 (토)",
+      "name": "꽁꽁브흐 33번째 세트",
+      "words": [
+        {
+          "fr": "rembourser",
+          "ipa": "/ʁɑ̃.buʁ.se/",
+          "pos": "동사 (1군 규칙 동사)",
+          "category": "B1 어휘",
+          "meaning": "환불하다, 상환하다; 갚다",
+          "tip": "물건값을 돌려받을 때는 'se faire rembourser'(환불받다), 빚이나 돈을 갚을 때는 'rembourser un prêt'(대출을 상환하다)처럼 써요. 명사형은 'le remboursement'(환불, 상환)이에요.",
+          "examples": [
+            {
+              "fr": "Je voudrais me faire rembourser ce manteau.",
+              "ko": "이 코트를 환불받고 싶어요."
+            },
+            {
+              "fr": "La banque m'a remboursé les frais.",
+              "ko": "은행이 수수료를 돌려줬어요."
+            },
+            {
+              "fr": "Il a remboursé sa dette petit à petit.",
+              "ko": "그는 빚을 조금씩 갚았어요."
+            }
+          ]
+        },
+        {
+          "fr": "se consacrer à",
+          "ipa": "/sə kɔ̃.sa.kʁe a/",
+          "pos": "대명동사구 (se consacrer à + 명사/동사원형)",
+          "category": "B1 어휘",
+          "meaning": "~에 전념하다, ~에 몰두하다",
+          "tip": "'se consacrer à + 명사/동사원형'으로 '무엇에 온 힘을 쏟다'라는 뜻이에요. 'se consacrer entièrement à…'(…에 온전히 전념하다)처럼 부사를 넣기도 하고, 'consacrer du temps à…'는 '…에 시간을 할애하다'라는 또 다른 표현이에요.",
+          "examples": [
+            {
+              "fr": "Elle se consacre à son nouveau projet.",
+              "ko": "그녀는 새 프로젝트에 전념하고 있어요."
+            },
+            {
+              "fr": "Je veux me consacrer davantage à ma famille.",
+              "ko": "가족에게 더 많은 시간을 쏟고 싶어요."
+            },
+            {
+              "fr": "Après le travail, il se consacre à la peinture.",
+              "ko": "퇴근 후 그는 그림에 몰두해요."
+            }
+          ]
+        },
+        {
+          "fr": "la compétence",
+          "ipa": "/la kɔ̃.pe.tɑ̃s/",
+          "pos": "명사 (여성형)",
+          "category": "B1 어휘",
+          "meaning": "능력, 역량; 전문 기술",
+          "tip": "사람이 가진 능력이나 업무 역량을 뜻해요. 주로 복수형 'les compétences'(역량, 기술)로 자주 쓰고, 'avoir des compétences en informatique'(컴퓨터 역량이 있다), 'développer ses compétences'(역량을 키우다)처럼 써요.",
+          "examples": [
+            {
+              "fr": "Ce poste demande de bonnes compétences en communication.",
+              "ko": "이 직무는 뛰어난 소통 능력을 요구해요."
+            },
+            {
+              "fr": "Elle a beaucoup développé ses compétences cette année.",
+              "ko": "그녀는 올해 역량을 많이 키웠어요."
+            },
+            {
+              "fr": "La patience est une compétence importante dans ce métier.",
+              "ko": "인내심은 이 직업에서 중요한 역량이에요."
+            }
+          ]
+        },
+        {
+          "fr": "Est-ce que je pourrais parler à… ?",
+          "ipa": "/ɛs.kə ʒə pu.ʁɛ paʁ.le a/",
+          "pos": "표현 (전화·방문 표현)",
+          "category": "실전 회화",
+          "meaning": "…와 통화할 수 있을까요?, …분 계신가요?",
+          "tip": "'Je pourrais parler à… ?'는 'Est-ce que je peux parler à… ?'보다 한 단계 더 공손한 표현이에요. 담당자를 찾을 때 'Est-ce que je pourrais parler à la personne qui s'occupe de… ?'(…을 담당하시는 분과 통화할 수 있을까요?)처럼 이어서 써요.",
+          "examples": [
+            {
+              "fr": "Bonjour, est-ce que je pourrais parler au service après-vente, s'il vous plaît ?",
+              "ko": "안녕하세요, 고객 서비스팀과 통화할 수 있을까요?"
+            },
+            {
+              "fr": "Est-ce que je pourrais parler à la personne qui s'occupe des remboursements ?",
+              "ko": "환불을 담당하시는 분과 통화할 수 있을까요?"
+            },
+            {
+              "fr": "Est-ce que je pourrais parler au responsable du magasin ?",
+              "ko": "매장 책임자분과 통화할 수 있을까요?"
+            }
+          ]
+        },
+        {
+          "fr": "Je me permets de vous écrire…",
+          "ipa": "/ʒə mə pɛʁ.mɛ də vu e.kʁiʁ/",
+          "pos": "표현 (격식 있는 이메일·편지 도입부)",
+          "category": "실전 회화",
+          "meaning": "실례를 무릅쓰고 이렇게 연락드립니다",
+          "tip": "'se permettre de + 동사원형'은 '감히 ~하다, 실례를 무릅쓰고 ~하다'라는 뜻이에요. 처음 보내는 정중한 메일의 첫 문장으로 'Je me permets de vous écrire pour + 동사원형 / au sujet de + 명사'(…에 대해 이렇게 글을 드립니다)처럼 써요.",
+          "examples": [
+            {
+              "fr": "Je me permets de vous écrire pour demander des informations sur la formation.",
+              "ko": "연수에 대한 정보를 여쭙고자 이렇게 글을 드립니다."
+            },
+            {
+              "fr": "Je me permets de vous écrire au sujet de ma commande.",
+              "ko": "주문 건에 대해 이렇게 연락드립니다."
+            },
+            {
+              "fr": "Je me permets de vous écrire pour confirmer notre rendez-vous.",
+              "ko": "저희 약속을 확인하고자 이렇게 글을 드립니다."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
